@@ -8,19 +8,18 @@ import { FooterComponent } from './shared/footer/footer.component';
 import { TranslateModule } from '@ngx-translate/core';
 
 @Component({
-  selector: 'app-root',
-  standalone: true,
-  imports: [
-    CommonModule,
-    RouterOutlet,
-    MaincontentComponent,
-    HeaderComponent,
-    SharedComponent,
-    FooterComponent,
-    TranslateModule,
-  ],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.scss'
+    selector: 'app-root',
+    imports: [
+        CommonModule,
+        RouterOutlet,
+        MaincontentComponent,
+        HeaderComponent,
+        SharedComponent,
+        FooterComponent,
+        TranslateModule,
+    ],
+    templateUrl: './app.component.html',
+    styleUrl: './app.component.scss'
 })
 export class AppComponent implements AfterViewInit{
   title = 'portfoliov3';

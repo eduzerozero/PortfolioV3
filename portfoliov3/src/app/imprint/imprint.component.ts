@@ -3,15 +3,13 @@ import { FooterComponent } from '../shared/footer/footer.component';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 
 @Component({
-  selector: 'app-imprint',
-  standalone: true,
-  imports: [
-    FooterComponent,
-    TranslateModule
-  ],
-  templateUrl: './imprint.component.html',
-  styleUrls: ['./imprint.component.scss', '../shared/footer/footer.component.scss']
-
+    selector: 'app-imprint',
+    imports: [
+        FooterComponent,
+        TranslateModule
+    ],
+    templateUrl: './imprint.component.html',
+    styleUrls: ['./imprint.component.scss', '../shared/footer/footer.component.scss']
 })
 export class ImprintComponent {
   constructor(private translate: TranslateService) {

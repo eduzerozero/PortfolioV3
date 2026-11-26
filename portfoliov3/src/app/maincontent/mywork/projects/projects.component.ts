@@ -5,14 +5,13 @@ import { Component, AfterViewInit, OnInit } from '@angular/core';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 
 @Component({
-  selector: 'app-projects',
-  standalone: true,
-  imports: [
-    TranslateModule,
-    CommonModule
-  ],
-  templateUrl: './projects.component.html',
-  styleUrls: ['./projects.component.scss'],
+    selector: 'app-projects',
+    imports: [
+        TranslateModule,
+        CommonModule
+    ],
+    templateUrl: './projects.component.html',
+    styleUrls: ['./projects.component.scss']
 })
 export class ProjectsComponent implements OnInit, AfterViewInit {
 

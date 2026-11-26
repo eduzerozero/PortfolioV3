@@ -4,14 +4,13 @@ import { Component, AfterViewInit, OnInit, NgModule } from '@angular/core';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 
 @Component({
-  selector: 'app-comments',
-  standalone: true,
-  imports: [
-    TranslateModule,
-    CommonModule,
-  ],
-  templateUrl: './comments.component.html',
-  styleUrls: ['./comments.component.scss'],
+    selector: 'app-comments',
+    imports: [
+        TranslateModule,
+        CommonModule,
+    ],
+    templateUrl: './comments.component.html',
+    styleUrls: ['./comments.component.scss']
 })
 export class CommentsComponent implements OnInit, AfterViewInit {
   translatedComments: any[] = [];

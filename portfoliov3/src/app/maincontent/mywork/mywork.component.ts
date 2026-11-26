@@ -5,16 +5,15 @@ import { ProjectsComponent } from './projects/projects.component';
 import { HeaderComponent } from '../../header/header.component';
 
 @Component({
-  selector: 'app-mywork',
-  standalone: true,
-  imports: [
-    ProjectsComponent,
-    CommonModule,
-    TranslateModule,
-    HeaderComponent
-  ],
-  templateUrl: './mywork.component.html',
-  styleUrl: './mywork.component.scss'
+    selector: 'app-mywork',
+    imports: [
+        ProjectsComponent,
+        CommonModule,
+        TranslateModule,
+        HeaderComponent
+    ],
+    templateUrl: './mywork.component.html',
+    styleUrl: './mywork.component.scss'
 })
 export class MyworkComponent implements AfterViewInit {
 

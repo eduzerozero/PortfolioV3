@@ -9,21 +9,20 @@ import { RouterOutlet } from '@angular/router';
 import { MyskillsComponent } from './myskills/myskills.component';
 
 @Component({
-  selector: 'app-maincontent',
-  standalone: true,
-  imports: [
-    StartsiteComponent,
-    RouterOutlet,
-    WhyMeComponent,
-    ReferenceComponent,
-    MyworkComponent,
-    ReferenceComponent,
-    MyconetentComponent,
-    LetusworkComponent,
-    MyskillsComponent
-  ],
-  templateUrl: './maincontent.component.html',
-  styleUrl: './maincontent.component.scss'
+    selector: 'app-maincontent',
+    imports: [
+        StartsiteComponent,
+        RouterOutlet,
+        WhyMeComponent,
+        ReferenceComponent,
+        MyworkComponent,
+        ReferenceComponent,
+        MyconetentComponent,
+        LetusworkComponent,
+        MyskillsComponent
+    ],
+    templateUrl: './maincontent.component.html',
+    styleUrl: './maincontent.component.scss'
 })
 export class MaincontentComponent {
 

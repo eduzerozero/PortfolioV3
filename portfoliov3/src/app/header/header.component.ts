@@ -1,22 +1,16 @@
 import { CommonModule } from '@angular/common';
-import { AfterViewInit, Component } from '@angular/core';
+import { Component } from '@angular/core';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
-import { WhyMeComponent } from '../maincontent/why-me/why-me.component';
 
 @Component({
   selector: 'app-header',
-  standalone: true,
-  imports: [
-    TranslateModule,
-    CommonModule,
-    WhyMeComponent
-  ],
+  imports: [TranslateModule, CommonModule],
   templateUrl: './header.component.html',
-  styleUrl: './header.component.scss'
+  styleUrl: './header.component.scss',
 })
 export class HeaderComponent {
   constructor(private translate: TranslateService) {
-    this.translate.setDefaultLang('en');    
+    this.translate.setDefaultLang('en');
   }
 
   openBurgerMenu() {
@@ -26,5 +20,4 @@ export class HeaderComponent {
   switchLanguegs(language: string) {
     this.translate.use(language);
   }
-
 }

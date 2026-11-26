@@ -4,15 +4,14 @@ import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { HeaderComponent } from '../../header/header.component';
 
 @Component({
-  selector: 'app-myskills',
-  standalone: true,
-  imports: [
-    IconsComponent,
-    TranslateModule,
-    HeaderComponent
-  ],
-  templateUrl: './myskills.component.html',
-  styleUrl: './myskills.component.scss'
+    selector: 'app-myskills',
+    imports: [
+        IconsComponent,
+        TranslateModule,
+        HeaderComponent
+    ],
+    templateUrl: './myskills.component.html',
+    styleUrl: './myskills.component.scss'
 })
 export class MyskillsComponent implements AfterViewInit {
   constructor(private translate: TranslateService) {

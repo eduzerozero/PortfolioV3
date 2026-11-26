@@ -3,14 +3,13 @@ import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { HeaderComponent } from '../../header/header.component';
 
 @Component({
-  selector: 'app-startsite',
-  standalone: true,
-  imports: [
-    TranslateModule,
-    HeaderComponent
-  ],
-  templateUrl: './startsite.component.html',
-  styleUrl: './startsite.component.scss'
+    selector: 'app-startsite',
+    imports: [
+        TranslateModule,
+        HeaderComponent
+    ],
+    templateUrl: './startsite.component.html',
+    styleUrl: './startsite.component.scss'
 })
 export class StartsiteComponent {
 
