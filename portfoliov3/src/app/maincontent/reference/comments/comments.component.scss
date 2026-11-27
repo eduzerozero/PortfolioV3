@@ -1,4 +1,4 @@
-@import '../../../../styles.scss';
+@use '../../../../styles/index' as *;
 
 .contant {
   width: 478px;
@@ -53,11 +53,12 @@
 
 @media (max-height: 850px) {
   .contant {
-      width: 535px !important;
-      height: 140px !important;
-      >.text {
-        width: 325px !important;
-      }
+    width: 535px !important;
+    height: 140px !important;
+
+    >.text {
+      width: 325px !important;
+    }
   }
 }
 
@@ -98,13 +99,15 @@
 
 @media (max-width: 510px) {
   .contant {
-      width: 100% !important;
-      padding: 20px !important;
+    width: 100% !important;
+    padding: 20px !important;
   }
+
   .comment {
     // min-width: 85% !important;
     width: 100%;
   }
+
   .text {
     font-size: 14px !important;
   }
@@ -112,18 +115,18 @@
 
 @media (max-width: 450px) {
   .comment {
-      // min-width: 75% !important;
+    // min-width: 75% !important;
   }
 }
 
 @media (max-width: 420px) {
   .comment {
-      // min-width: 70% !important;
+    // min-width: 70% !important;
   }
 }
 
 @media (max-width: 380px) {
-  
+
   .comment {
     flex-direction: column;
     height: 100%;
@@ -131,7 +134,7 @@
   }
 
   .text {
-    width: 100% !important; 
+    width: 100% !important;
   }
 
   .line {

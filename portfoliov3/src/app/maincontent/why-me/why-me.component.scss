@@ -1,4 +1,4 @@
-@import '../../../styles.scss';
+@use '../../../styles/index' as *;
 
 .content {
     height: 104vh;
@@ -187,6 +187,7 @@
 @media (max-height: 850px) {
     .container {
         margin-bottom: 170px !important;
+
         >a {
             margin-top: 570px !important;
         }
@@ -216,6 +217,7 @@
         >.arrow {
             display: none;
         }
+
         .btn {
             margin-top: 20px;
             margin-left: 50%
@@ -234,15 +236,19 @@
         flex-direction: column;
         gap: 50px;
     }
+
     .infos-content {
         width: 100%;
     }
+
     .about-me {
         width: 100% !important;
     }
+
     .img_animation-remote {
         margin-right: 18px;
     }
+
     .btn {
         margin-left: 0px !important;
         width: 100%;
@@ -256,24 +262,30 @@
     .container {
         align-items: flex-start !important;
     }
+
     .btn {
         margin-left: 0px !important;
     }
+
     .i_am {
         display: flex;
         align-items: center;
         justify-content: center;
         font-size: 32px !important;
     }
+
     .icons {
         margin-top: 30px;
     }
+
     .why-me-text {
         font-size: 32px !important;
     }
+
     .about-me {
         font-size: 16px !important;
     }
+
     .icon-text {
         font-size: 16px !important;
     }
@@ -284,12 +296,11 @@
     .btn {
         margin-left: 0px !important;
     }
+
     .why-me-text {
         font-size: 32px !important;
     }
 
 }
 
-.target {
-   
-}
+.target {}

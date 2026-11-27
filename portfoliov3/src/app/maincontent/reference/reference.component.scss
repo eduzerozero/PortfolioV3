@@ -1,4 +1,4 @@
-@import '../../../styles.scss';
+@use '../../../styles/index' as *;
 
 .container {
     height: 100%;
@@ -258,6 +258,7 @@
         font-size: 32px !important;
     }
 }
+
 @media (max-width: 380px) {
     .page {
         // margin-left: 92px !important;
@@ -268,6 +269,7 @@
     .reference {
         font-size: 32px !important;
     }
+
     .page {
         // margin-left: 92px !important;
     }

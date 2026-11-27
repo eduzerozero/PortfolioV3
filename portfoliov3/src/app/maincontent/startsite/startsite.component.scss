@@ -1,4 +1,4 @@
-@import '../../../styles.scss';
+@use '../../../styles/index' as *;
 
 .content {
     height: 100%;
@@ -207,6 +207,7 @@
     .name {
         font-size: 45px !important;
     }
+
     .content {
         height: 75vh !important;
     }
@@ -221,7 +222,7 @@
 }
 
 @media (max-width: 460px) {
-    
+
     .me-img {
         height: 390px;
     }
@@ -233,7 +234,7 @@
     .name {
         font-size: 42px !important;
     }
-    
+
 }
 
 @media (max-width: 320px) {

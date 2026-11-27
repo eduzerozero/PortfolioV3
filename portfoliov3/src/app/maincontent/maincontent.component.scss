@@ -1,12 +1,13 @@
-@import '../../styles.scss';
+@use '../../styles/index' as *;
 
 
 :host {
-    
-        display: flex;
-        position: relative;
-    
+
+    display: flex;
+    position: relative;
+
 }
+
 .content {
     margin-left: 172px;
     width: 100vw;
@@ -28,6 +29,7 @@
         overflow-x: hidden;
         background-image: linear-gradient(to bottom, rgb(22, 22, 22), rgb(12, 12, 12));
     }
+
     .switch-component {
         flex-direction: column-reverse;
     }

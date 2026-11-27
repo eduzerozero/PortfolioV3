@@ -1,4 +1,4 @@
-@import '../../../styles.scss';
+@use '../../../styles/index' as *;
 
 .container {
   height: 100%;
@@ -200,7 +200,7 @@ input[type="submit"]:disabled {
 
 @media (max-height: 850px) {
   #message {
-     height: 180px !important;
+    height: 180px !important;
   }
 }
 

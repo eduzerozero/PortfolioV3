@@ -1,4 +1,4 @@
-@import '../../styles.scss';
+@use '../../styles/index' as *;
 
 .header-content {
 
@@ -37,14 +37,14 @@
 }
 
 .link {
-    
-        font-size: 30px;
-        text-decoration: none;
-        color: #4A4A4A;
 
-        &:hover {
-            color: white;
-        }
+    font-size: 30px;
+    text-decoration: none;
+    color: #4A4A4A;
+
+    &:hover {
+        color: white;
+    }
 
 }
 

@@ -1,4 +1,4 @@
-@import '../../styles.scss';
+@use '../../styles/index' as *;
 
 .content {
     max-width: 100vw;
@@ -6,6 +6,7 @@
     background-color: black;
     color: white;
     overflow-y: scroll;
+
     >a {
         text-decoration: none;
         color: $prime;
@@ -16,6 +17,7 @@
     padding: 30px;
     margin-left: 172px;
     margin-bottom: 200px;
+
     >a {
         text-decoration: none;
         color: $prime;

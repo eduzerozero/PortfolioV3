@@ -1,4 +1,4 @@
-@import '../../../styles.scss';
+@use '../../../styles/index' as *;
 
 .container_footer {
   background-color: $prime;
@@ -64,7 +64,8 @@
   .Legal_notice {
     display: flex;
     text-decoration: none;
-    color: #4A4A4A;;
+    color: #4A4A4A;
+    ;
 
     &:hover {
       cursor: pointer;
@@ -75,7 +76,8 @@
   .privacy_policy {
     display: flex;
     text-decoration: none;
-    color: #4A4A4A;;
+    color: #4A4A4A;
+    ;
 
     &:hover {
       cursor: pointer;
