@@ -1,4 +1,4 @@
-import { Component, AfterViewInit } from '@angular/core';
+import { Component, AfterViewInit, ChangeDetectionStrategy } from '@angular/core';
 
 import { TranslateModule,  TranslateService } from "@ngx-translate/core";
 import { ProjectsComponent } from './projects/projects.component';
@@ -12,6 +12,7 @@ import { HeaderComponent } from '../../header/header.component';
     HeaderComponent
 ],
     templateUrl: './mywork.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './mywork.component.scss'
 })
 export class MyworkComponent implements AfterViewInit {

@@ -1,6 +1,6 @@
 
 import { HttpClient } from '@angular/common/http';
-import { Component, AfterViewInit } from '@angular/core';
+import { Component, AfterViewInit, ChangeDetectionStrategy } from '@angular/core';
 import { FormsModule, NgForm } from '@angular/forms';
 import { TranslateModule, TranslateService } from "@ngx-translate/core";
 
@@ -11,6 +11,7 @@ import { TranslateModule, TranslateService } from "@ngx-translate/core";
         TranslateModule,
     ],
     templateUrl: './myconetent.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './myconetent.component.scss'
 })
 export class MyconetentComponent implements AfterViewInit {

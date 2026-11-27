@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { HeaderComponent } from '../../header/header.component';
 
@@ -9,6 +9,7 @@ import { HeaderComponent } from '../../header/header.component';
         HeaderComponent
     ],
     templateUrl: './startsite.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './startsite.component.scss'
 })
 export class StartsiteComponent {

@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { FooterComponent } from '../shared/footer/footer.component';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 
@@ -9,6 +9,7 @@ import { TranslateModule, TranslateService } from '@ngx-translate/core';
         TranslateModule
     ],
     templateUrl: './policy.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './policy.component.scss'
 })
 export class PolicyComponent {

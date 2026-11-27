@@ -1,4 +1,4 @@
-import { AfterViewInit, Component } from '@angular/core';
+import { AfterViewInit, Component, ChangeDetectionStrategy } from '@angular/core';
 import { IconsComponent } from './icons/icons.component';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { HeaderComponent } from '../../header/header.component';
@@ -11,6 +11,7 @@ import { HeaderComponent } from '../../header/header.component';
         HeaderComponent
     ],
     templateUrl: './myskills.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './myskills.component.scss'
 })
 export class MyskillsComponent implements AfterViewInit {

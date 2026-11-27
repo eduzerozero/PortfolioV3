@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { FooterComponent } from './footer/footer.component';
 
 @Component({
@@ -7,6 +7,7 @@ import { FooterComponent } from './footer/footer.component';
         FooterComponent
     ],
     templateUrl: './shared.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './shared.component.scss'
 })
 export class SharedComponent {

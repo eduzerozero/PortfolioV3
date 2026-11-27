@@ -1,10 +1,11 @@
-import { AfterViewInit, Component } from '@angular/core';
+import { AfterViewInit, Component, ChangeDetectionStrategy } from '@angular/core';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 
 @Component({
   selector: 'app-why-me',
   imports: [TranslateModule],
   templateUrl: './why-me.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './why-me.component.scss',
 })
 export class WhyMeComponent implements AfterViewInit {

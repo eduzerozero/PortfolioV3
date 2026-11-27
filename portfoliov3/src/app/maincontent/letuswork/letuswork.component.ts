@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 
 @Component({
@@ -7,6 +7,7 @@ import { TranslateModule, TranslateService } from '@ngx-translate/core';
         TranslateModule
     ],
     templateUrl: './letuswork.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './letuswork.component.scss'
 })
 export class LetusworkComponent {

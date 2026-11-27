@@ -1,4 +1,4 @@
-import { AfterViewInit, Component, ViewChild } from '@angular/core';
+import { AfterViewInit, Component, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { CommentsComponent } from './comments/comments.component';
 
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
@@ -10,6 +10,7 @@ import { TranslateModule, TranslateService } from '@ngx-translate/core';
     TranslateModule
 ],
     templateUrl: './reference.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './reference.component.scss'
 })
 export class ReferenceComponent implements AfterViewInit{
