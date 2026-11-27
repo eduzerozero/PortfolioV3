@@ -1,9 +1,9 @@
 import { AfterViewInit, Component, ChangeDetectionStrategy } from '@angular/core';
 
 import { RouterOutlet } from '@angular/router';
-import { MaincontentComponent } from './maincontent/maincontent.component';
+
 import { HeaderComponent } from './header/header.component';
-import { SharedComponent } from './shared/shared.component';
+
 import { FooterComponent } from './shared/footer/footer.component';
 import { TranslateModule } from '@ngx-translate/core';
 
@@ -11,9 +11,7 @@ import { TranslateModule } from '@ngx-translate/core';
     selector: 'app-root',
     imports: [
     RouterOutlet,
-    MaincontentComponent,
     HeaderComponent,
-    SharedComponent,
     FooterComponent,
     TranslateModule
 ],

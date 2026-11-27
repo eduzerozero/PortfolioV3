@@ -1,11 +1,10 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
-import { FooterComponent } from '../shared/footer/footer.component';
+
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 
 @Component({
     selector: 'app-imprint',
     imports: [
-        FooterComponent,
         TranslateModule
     ],
     templateUrl: './imprint.component.html',

@@ -5,14 +5,13 @@ import { ReferenceComponent } from './reference/reference.component';
 import { MyworkComponent } from './mywork/mywork.component';
 import { MyconetentComponent } from './myconetent/myconetent.component';
 import { LetusworkComponent } from './letuswork/letuswork.component';
-import { RouterOutlet } from '@angular/router';
+
 import { MyskillsComponent } from './myskills/myskills.component';
 
 @Component({
     selector: 'app-maincontent',
     imports: [
         StartsiteComponent,
-        RouterOutlet,
         WhyMeComponent,
         ReferenceComponent,
         MyworkComponent,

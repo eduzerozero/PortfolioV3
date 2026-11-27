@@ -1,15 +1,14 @@
 import { AfterViewInit, Component, ChangeDetectionStrategy } from '@angular/core';
 import { IconsComponent } from './icons/icons.component';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
-import { HeaderComponent } from '../../header/header.component';
+
 
 @Component({
     selector: 'app-myskills',
     imports: [
         IconsComponent,
         TranslateModule,
-        HeaderComponent
-    ],
+        ],
     templateUrl: './myskills.component.html',
     changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './myskills.component.scss'

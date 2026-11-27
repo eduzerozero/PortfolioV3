@@ -2,15 +2,14 @@ import { Component, AfterViewInit, ChangeDetectionStrategy } from '@angular/core
 
 import { TranslateModule,  TranslateService } from "@ngx-translate/core";
 import { ProjectsComponent } from './projects/projects.component';
-import { HeaderComponent } from '../../header/header.component';
+
 
 @Component({
     selector: 'app-mywork',
     imports: [
     ProjectsComponent,
     TranslateModule,
-    HeaderComponent
-],
+    ],
     templateUrl: './mywork.component.html',
     changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './mywork.component.scss'
