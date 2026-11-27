@@ -1,15 +1,14 @@
 
 
-import { CommonModule } from '@angular/common';
+
 import { Component, AfterViewInit, OnInit } from '@angular/core';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 
 @Component({
     selector: 'app-projects',
     imports: [
-        TranslateModule,
-        CommonModule
-    ],
+    TranslateModule
+],
     templateUrl: './projects.component.html',
     styleUrls: ['./projects.component.scss']
 })

@@ -1,14 +1,13 @@
 
-import { CommonModule } from '@angular/common';
+
 import { Component, AfterViewInit, OnInit, NgModule } from '@angular/core';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 
 @Component({
     selector: 'app-comments',
     imports: [
-        TranslateModule,
-        CommonModule,
-    ],
+    TranslateModule
+],
     templateUrl: './comments.component.html',
     styleUrls: ['./comments.component.scss']
 })

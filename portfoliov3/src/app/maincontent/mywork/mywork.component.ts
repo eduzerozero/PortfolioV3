@@ -1,5 +1,5 @@
 import { Component, AfterViewInit } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { TranslateModule,  TranslateService } from "@ngx-translate/core";
 import { ProjectsComponent } from './projects/projects.component';
 import { HeaderComponent } from '../../header/header.component';
@@ -7,11 +7,10 @@ import { HeaderComponent } from '../../header/header.component';
 @Component({
     selector: 'app-mywork',
     imports: [
-        ProjectsComponent,
-        CommonModule,
-        TranslateModule,
-        HeaderComponent
-    ],
+    ProjectsComponent,
+    TranslateModule,
+    HeaderComponent
+],
     templateUrl: './mywork.component.html',
     styleUrl: './mywork.component.scss'
 })

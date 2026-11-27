@@ -1,5 +1,5 @@
 import { AfterViewInit, Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { RouterOutlet } from '@angular/router';
 import { MaincontentComponent } from './maincontent/maincontent.component';
 import { HeaderComponent } from './header/header.component';
@@ -10,14 +10,13 @@ import { TranslateModule } from '@ngx-translate/core';
 @Component({
     selector: 'app-root',
     imports: [
-        CommonModule,
-        RouterOutlet,
-        MaincontentComponent,
-        HeaderComponent,
-        SharedComponent,
-        FooterComponent,
-        TranslateModule,
-    ],
+    RouterOutlet,
+    MaincontentComponent,
+    HeaderComponent,
+    SharedComponent,
+    FooterComponent,
+    TranslateModule
+],
     templateUrl: './app.component.html',
     styleUrl: './app.component.scss'
 })

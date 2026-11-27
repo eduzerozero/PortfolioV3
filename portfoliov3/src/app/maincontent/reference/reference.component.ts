@@ -1,15 +1,14 @@
 import { AfterViewInit, Component, ViewChild } from '@angular/core';
 import { CommentsComponent } from './comments/comments.component';
-import { CommonModule } from '@angular/common';
+
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 
 @Component({
     selector: 'app-reference',
     imports: [
-        CommentsComponent,
-        TranslateModule,
-        CommonModule,
-    ],
+    CommentsComponent,
+    TranslateModule
+],
     templateUrl: './reference.component.html',
     styleUrl: './reference.component.scss'
 })

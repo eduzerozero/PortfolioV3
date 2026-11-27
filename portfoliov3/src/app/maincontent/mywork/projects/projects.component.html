@@ -1,59 +1,57 @@
 
-<div *ngFor="let project of translatedComments; trackBy: trackComment" class="contant hidden">
+@for (project of translatedComments; track trackComment($index, project)) {
+  <div class="contant hidden">
     <div class="top">
-        <div class="top_contant">
-            <span class="number">{{ project.number }}</span>
-            <span class="headline">Project {{ project.name }}</span>
-        </div>
+      <div class="top_contant">
+        <span class="number">{{ project.number }}</span>
+        <span class="headline">Project {{ project.name }}</span>
+      </div>
     </div>
-
-
     <div class="main">
-        <div class="container">
-            <div class="mid">
-                <div class="text_left">
-                    <div class="main_text">
-                        <div class="point"></div>
-                        <div class="text">
-                            <div class="headline">
-                                <span class="title">{{ 'myWork.About' | translate }}</span>
-                                <div class="subline">{{ project.text }}</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="main_text target3">
-                        <div class="point"></div>
-                        <div class="text">
-                            <div class="headline">
-                                <span class="title">{{ 'myWork.technologies' | translate }}</span>
-                                <div class="subline">{{ project.technologies }}</div>
-                            </div>
-                        </div>
-                    </div>
+      <div class="container">
+        <div class="mid">
+          <div class="text_left">
+            <div class="main_text">
+              <div class="point"></div>
+              <div class="text">
+                <div class="headline">
+                  <span class="title">{{ 'myWork.About' | translate }}</span>
+                  <div class="subline">{{ project.text }}</div>
                 </div>
+              </div>
             </div>
-
-            <div class="project_img">
-                <img [src]="project.img" alt="{{ project.name }}">
-                <div class="btn">
-                    <a [href]="project.gitHub" target="_blank" class="myButton">GitHub</a>
-                    <a [href]="project.liveTest" target="_blank" class="secondButton">Live Test</a>
+            <div class="main_text target3">
+              <div class="point"></div>
+              <div class="text">
+                <div class="headline">
+                  <span class="title">{{ 'myWork.technologies' | translate }}</span>
+                  <div class="subline">{{ project.technologies }}</div>
                 </div>
+              </div>
             </div>
+          </div>
         </div>
-
-        <div class="bottom_text target3">
-            <div class="point"></div>
-            <div class="text_content">
-                <div class="bottom_headline">
-                    <span class="title">{{ 'myWork.learned' | translate }}</span>
-                    <div class="subline">{{ project.learned }}</div>
-                </div>
-            </div>
+        <div class="project_img">
+          <img [src]="project.img" alt="{{ project.name }}">
+          <div class="btn">
+            <a [href]="project.gitHub" target="_blank" class="myButton">GitHub</a>
+            <a [href]="project.liveTest" target="_blank" class="secondButton">Live Test</a>
+          </div>
         </div>
+      </div>
+      <div class="bottom_text target3">
+        <div class="point"></div>
+        <div class="text_content">
+          <div class="bottom_headline">
+            <span class="title">{{ 'myWork.learned' | translate }}</span>
+            <div class="subline">{{ project.learned }}</div>
+          </div>
+        </div>
+      </div>
     </div>
     <input type="checkbox" id="toggle-{{project.number}}" class="expent-btn">
     <label for="toggle-{{project.number}}" class="show-more">
-        <img src="./assets/img/Polygon 3.png" alt="">
+      <img src="./assets/img/Polygon 3.png" alt="">
     </label>
-</div>
+  </div>
+}
