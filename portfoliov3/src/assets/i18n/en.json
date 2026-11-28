@@ -1,4 +1,10 @@
 {
+
+    "startsite": {
+           "subtitle": "Cyber Security Student",
+           "description": "Security Monitoring · Network Security · Software Development",
+           "specialization": "Linux · Python · SIEM · Networking"
+        }, 
     "myWork": {
         "myWork": "My Work",
         "About": "About the project",
@@ -18,10 +24,10 @@
         "text3-Project1": "The focus in Mafia 5 is Object-oriented with class-based programming to develop a well-designed game with complex tasks such as collision detection."
     },
     "header": {
-        "contact": "Contact",
-        "mywork": "My Work",
-        "skills": "Skills",
-        "whyme": "Why Me"
+    "contact": "Contact",
+    "mywork": "Projects",
+    "skills": "Skills",
+    "whyme": "About Me"
     },
     "whyme": {
         "whyme": "Why Me",

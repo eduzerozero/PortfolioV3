@@ -1,4 +1,10 @@
 {
+
+    "startsite": {
+            "subtitle": "Cyber-Security-Student",
+            "description": "Security Monitoring · Netzwerksicherheit · Softwareentwicklung",
+            "specialization": "Linux · Python · SIEM · Netzwerke"
+        },
     "myWork": {
         "myWork": "Meine Arbeit",
         "About": "Über das Projekt",
@@ -18,10 +24,10 @@
         "text3-Project1": "Der Fokus bei Mafia 5 liegt auf objektorientierter, klassenbasierter Programmierung, um ein gut gestaltetes Spiel mit komplexen Aufgaben wie Kollisionsdetektion zu entwickeln."
     },
     "header": {
-        "contact": "Kontakt",
-        "mywork": "Arbeit",
-        "skills": "Fähigkeiten",
-        "whyme": "Warum ich"
+    "contact": "Kontakt",
+    "mywork": "Projekte",
+    "skills": "Kenntnisse",
+    "whyme": "Über mich"
     },
     "whyme": {
         "whyme": "Warum ich",

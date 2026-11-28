@@ -1,25 +1,51 @@
-<div  class="content fontQuantico">
-    <div class="top">
-        <div class="top_bar">
-            <div class="social-medias">
-                <a href="mailto:likeaedu@mail.com"><img src="assets/img/Vector.png" alt=""></a>
-                <a href="https://www.linkedin.com/in/eduard-kammerzel-877b77206/" target="_blank"><img src="assets/img/Vector2.png" alt=""></a>
-                <a href="https://github.com/xSportlich" target="_blank"><img src="assets/img/Vector3.png" alt=""></a>
-            </div>
-            <div class="langueges">
-                <a id="german" (click)="switchLanguegs('de')" >DE</a>
-                <div class="space-content"></div>
-                <a id="english" class="point" (click)="switchLanguegs('en')">EN</a>
-            </div>
-        </div>
+<div class="content fontQuantico">
+  <div class="top">
+    <div class="top_bar">
+      <div class="social-medias">
+        <a href="mailto:likeaedu@mail.com"
+          ><img src="assets/img/Vector.png" alt=""
+        /></a>
+        <a
+          href="https://www.linkedin.com/in/eduard-kammerzel-877b77206/"
+          target="_blank"
+          ><img src="assets/img/Vector2.png" alt=""
+        /></a>
+        <a href="https://github.com/xSportlich" target="_blank"
+          ><img src="assets/img/Vector3.png" alt=""
+        /></a>
+      </div>
+      <div class="langueges">
+        <a id="german" (click)="switchLanguegs('de')">DE</a>
+        <div class="space-content"></div>
+        <a id="english" class="point" (click)="switchLanguegs('en')">EN</a>
+      </div>
     </div>
-    <div class="mid">
-        <div class="title hidden">
-            <div class="alzey">Alzey</div>
-            <div class="name ">Eduard Kammerzel</div> 
-            <div class="subtitle">Frontend Developer</div>
-        </div>
-        <div><img class="me-img" src="assets/img/Udo1uGeg.png" alt=""></div>
-        <a href="#whyme"><img src="assets/img/Arrow to switch the sections.png" alt=""></a>
+  </div>
+  <div class="mid">
+    <div class="title">
+      <div class="alzey">Alzey</div>
+
+      <div class="name">Eduard Kammerzel</div>
+
+      <div class="subtitle">
+        {{ "startsite.subtitle" | translate }}
+      </div>
+
+      <div class="description">
+        {{ "startsite.description" | translate }}
+      </div>
+
+      <div class="specialization">
+        <span>Linux</span>
+        <span>Python</span>
+        <span>SIEM</span>
+        <span>Networking</span>
+        <span>Docker</span>
+      </div>
     </div>
+    <div><img class="me-img" src="assets/img/Udo1uGeg.png" alt="" /></div>
+    <a href="#whyme"
+      ><img src="assets/img/Arrow to switch the sections.png" alt=""
+    /></a>
+  </div>
 </div>
