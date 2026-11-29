@@ -1,3 +1,4 @@
+import { TranslateModule } from '@ngx-translate/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { LetusworkComponent } from './letuswork.component';
@@ -8,7 +9,7 @@ describe('LetusworkComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [LetusworkComponent]
+      imports: [LetusworkComponent, TranslateModule.forRoot()]
     })
     .compileComponents();
     

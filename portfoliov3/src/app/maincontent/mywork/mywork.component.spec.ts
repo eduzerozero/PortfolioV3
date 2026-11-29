@@ -1,3 +1,4 @@
+import { TranslateModule } from '@ngx-translate/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { MyworkComponent } from './mywork.component';
@@ -8,7 +9,7 @@ describe('MyworkComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [MyworkComponent]
+      imports: [MyworkComponent, TranslateModule.forRoot()]
     })
     .compileComponents();
     
