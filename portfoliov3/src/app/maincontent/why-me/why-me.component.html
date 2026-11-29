@@ -1,34 +1,58 @@
-<div id="whyme" class="content fontQuantico scroll_smooth">
-    <div class="container">
-        <div class="why-me-text target1">{{'whyme.whyme' | translate}}</div>
-        <div class="infos-content">
-            <div class="about-me">{{'whyme.text1' | translate}}</div>
-            <div class="i_am">{{'whyme.iam' | translate}}</div>
-            <div class="icons">
-                <div class="info">
-                    <div class="img_animation-group">
-                        <img src="assets/img/Group 60.png" alt="">
-                        <img class="group_extra" src="assets/img/Ellipse 20.png" alt="">
-                    </div>
-                    <span class="icon-text">Alzey</span>
-                </div>
-                <div class="info">
-                    <div class="img_animation-remote">
-                        <img class="pa-img" src="assets/img/Vector 23.png" alt="">
-                        <img src="assets/img/Icon Remote.png" alt="">
-                    </div>
-                    <span class="icon-text">{{'whyme.remote' | translate}}</span>
-                </div>
-                <div class="info">
-                    <div class="coffer-animation">
-                        <img class="handel" src="assets/img/Rectangle 126.png" alt="">
-                        <img class="coffer" src="assets/img/Koffer.png" alt="">
-                    </div>
-                    <span class="icon-text">{{'whyme.relocate' | translate}}</span>
-                </div>
-            </div>
+<section id="whyme" class="content fontQuantico scroll_smooth">
+  <div class="container">
+    <h2 class="why-me-text target1">
+      {{ "whyme.whyme" | translate }}
+    </h2>
+
+    <div class="infos-content">
+      <div class="section-label">
+        {{ "whyme.label" | translate }}
+      </div>
+
+      <h3 class="headline">
+        {{ "whyme.headline" | translate }}
+      </h3>
+
+      <div class="about-me">
+        <p>{{ "whyme.text1" | translate }}</p>
+        <p>{{ "whyme.text2" | translate }}</p>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-card">
+          <span class="card-number">01</span>
+          <h4>{{ "whyme.education" | translate }}</h4>
+          <p>{{ "whyme.educationText" | translate }}</p>
         </div>
-        <div class="btn"><a href="#contact" class="myButton">{{'whyme.contactme' | translate}}</a></div>
-        <a class="arrow" href="#skills"><img src="assets/img/Arrow to switch the sections.png" alt=""></a>
+
+        <div class="info-card">
+          <span class="card-number">02</span>
+          <h4>{{ "whyme.security" | translate }}</h4>
+          <p>{{ "whyme.securityText" | translate }}</p>
+        </div>
+
+        <div class="info-card">
+          <span class="card-number">03</span>
+          <h4>{{ "whyme.infrastructure" | translate }}</h4>
+          <p>{{ "whyme.infrastructureText" | translate }}</p>
+        </div>
+
+        <div class="info-card">
+          <span class="card-number">04</span>
+          <h4>{{ "whyme.development" | translate }}</h4>
+          <p>{{ "whyme.developmentText" | translate }}</p>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a href="#contact" class="myButton">
+          {{ "whyme.contactme" | translate }}
+        </a>
+      </div>
     </div>
-</div>
+
+    <a class="arrow" href="#skills" aria-label="Skills">
+      <img src="assets/img/Arrow to switch the sections.png" alt="" />
+    </a>
+  </div>
+</section>

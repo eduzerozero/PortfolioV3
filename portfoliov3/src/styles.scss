@@ -42,42 +42,40 @@ body {
 }
 
 /* quantico-regular - latin */
+/* Quantico Regular */
+@font-face {
+  font-display: swap;
+  font-family: 'Quantico';
+  font-style: normal;
+  font-weight: 400;
+  src: url('./assets/fonts/quantico-v17-latin-regular.woff2') format('woff2');
+}
+
+/* Quantico Italic */
+@font-face {
+  font-display: swap;
+  font-family: 'Quantico';
+  font-style: italic;
+  font-weight: 400;
+  src: url('./assets/fonts/quantico-v17-latin-italic.woff2') format('woff2');
+}
+
+/* Quantico Bold */
 @font-face {
   font-display: swap;
   font-family: 'Quantico';
   font-style: normal;
   font-weight: 700;
-  src: url('../src/assets/fonts/quantico-v17-latin-700.woff2') format('woff2');
+  src: url('./assets/fonts/quantico-v17-latin-700.woff2') format('woff2');
 }
 
+/* Quantico Bold Italic */
 @font-face {
   font-display: swap;
   font-family: 'Quantico';
   font-style: italic;
   font-weight: 700;
-  src: url('../src/assets/fonts/quantico-v17-latin-700italic.woff2') format('woff2');
-}
-
-/* quantico-700 - latin */
-@font-face {
-  font-display: swap;
-  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
-  font-family: 'Quantico';
-  font-style: normal;
-  font-weight: 700;
-  src: url('../src/assets/fonts/quantico-v17-latin-700italic.woff2') format('woff2');
-  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
-}
-
-/* quantico-700italic - latin */
-@font-face {
-  font-display: swap;
-  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
-  font-family: 'Quantico';
-  font-style: italic;
-  font-weight: 700;
-  src: url('../src/assets/fonts/quantico-v17-latin-700.woff2') format('woff2');
-  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  src: url('./assets/fonts/quantico-v17-latin-700italic.woff2') format('woff2');
 }
 
 .fontQuantico {

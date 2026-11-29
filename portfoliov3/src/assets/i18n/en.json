@@ -30,18 +30,32 @@
     "whyme": "About Me"
     },
     "whyme": {
-        "whyme": "Why Me",
-        "text1": "I am always motivated to learn new technologies and continuously develop my skills. My ability to tackle complex challenges, combined with my passion for programming, makes me a valuable member of your team.","technologies": "Technologies I have used",
-        "iam": "I am",
-        "remote": "open to work remote",
-        "relocate": "open to relocate",
-        "contactme": "Contact me"
+    "whyme": "About Me",
+    "label": "GET TO KNOW ME",
+    "headline": "Passionate about technology. Focused on security.",
+    "text1": "I am currently pursuing a B.Sc. in Cyber Security at IU International University. With a background in software development, I am expanding my knowledge in network security, Linux systems and security monitoring.",
+    "text2": "Through hands-on projects and my own homelab, I continuously develop my practical skills and deepen my understanding of cybersecurity.",
+    "education": "Education",
+    "educationText": "B.Sc. Cyber Security",
+    "security": "Security",
+    "securityText": "SIEM & Network Security",
+    "infrastructure": "Infrastructure",
+    "infrastructureText": "Linux & Homelab",
+    "development": "Development",
+    "developmentText": "Python & Angular",
+    "contactme": "Contact me"
     },
     "myskills": {
-        "whyme": "My Skills",
-        "text1": "The IT industry is evolving rapidly, with new technologies and methodologies constantly emerging. To continuously enhance my IT skills, I rely on a forward-thinking approach, a curious mindset, and a strong commitment to lifelong learning.",
-        "text2": "I am always happy to learn new technologies,just tell me what you meed."
-    },
+    "whyme": "Technical Skills",
+    "label": "MY TECHNICAL TOOLKIT",
+    "headline": "Knowledge meets practice.",
+    "text1": "Technologies and tools I use in my studies, security labs and personal projects.",
+    "security": "Cyber Security",
+    "networking": "Networking",
+    "infrastructure": "Infrastructure",
+    "development": "Software Development",
+    "projects": "Explore my projects"
+    }    ,
     "reference": {
         "reference" : "Reference",
         "text1": "Working with Eduard on our Kanban board project was truly enriching. His creative ideas took the project to a whole new level. You could see how curious he is and how much he enjoys developing himself.",
