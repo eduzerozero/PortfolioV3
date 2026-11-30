@@ -1,44 +1,38 @@
-import { Component, AfterViewInit, ChangeDetectionStrategy } from '@angular/core';
-
-import { TranslateModule,  TranslateService } from "@ngx-translate/core";
+import { Component, AfterViewInit, OnDestroy } from '@angular/core';
+import { TranslateModule } from '@ngx-translate/core';
 import { ProjectsComponent } from './projects/projects.component';
 
-
 @Component({
-    selector: 'app-mywork',
-    imports: [
-    ProjectsComponent,
-    TranslateModule,
-    ],
-    templateUrl: './mywork.component.html',
-    changeDetection: ChangeDetectionStrategy.Eager,
-    styleUrl: './mywork.component.scss'
+  selector: 'app-mywork',
+  imports: [ProjectsComponent, TranslateModule],
+  templateUrl: './mywork.component.html',
+  styleUrl: './mywork.component.scss',
 })
-export class MyworkComponent implements AfterViewInit {
+export class MyworkComponent implements AfterViewInit, OnDestroy {
+  private observer?: IntersectionObserver;
 
-  constructor(private translate: TranslateService) {
-    this.translate.setDefaultLang('en');
+  ngAfterViewInit(): void {
+    this.changeColor();
   }
 
+  private changeColor(): void {
+    const navigation = document.getElementById('work');
+    const target = document.querySelector('.target3');
 
-  ngAfterViewInit() {
-    this.cangeColor(); 
-  }
+    if (!navigation || !target) {
+      return;
+    }
 
-  cangeColor() {
-    let contact: any = document.getElementById('work');
-    const observer = new IntersectionObserver((entries) => {
+    this.observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          contact.classList.add('white');
-        } else {
-          contact.classList.remove('white');
-        }
+        navigation.classList.toggle('white', entry.isIntersecting);
       });
     });
-    
-    const hiddenElements = document.querySelectorAll('.target3');
-    hiddenElements.forEach((el) => observer.observe(el));
+
+    this.observer.observe(target);
+  }
+
+  ngOnDestroy(): void {
+    this.observer?.disconnect();
   }
 }
-

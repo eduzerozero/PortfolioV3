@@ -1,12 +1,69 @@
 {
+    "projects": {
+        "learning": {
+    "title": "Weiterbildung",
+    "label": "Studium & kontinuierliches Lernen",
+    "headline": "Immer lernen. Immer weiterentwickeln.",
+    "description": "Verbindung von akademischem Wissen und praktischen Erfahrungen im Bereich Cyber Security.",
+    "nextSection": "Zum Kontaktbereich",
 
+    "university": {
+        "category": "Akademische Ausbildung",
+        "description": "Bachelorstudium mit Schwerpunkten in IT-Sicherheit, Netzwerktechnik, Kryptografie und Betriebssystemen."
+    },
+
+    "tryhackme": {
+        "category": "Praktisches Training",
+        "institution": "Praxisorientierte Security Labs",
+        "description": "Praktische CTF-Aufgaben, Netzwerkanalyse, Linux, Enumeration und Grundlagen des Penetration Testings."
+    },
+
+    "development": {
+        "category": "Softwareentwicklung",
+        "description": "Praxisorientierte Weiterbildung in moderner Webentwicklung, Programmierung und der Umsetzung eigener Softwareprojekte."
+    },
+
+    "independent": {
+        "category": "Eigenständiges Lernen",
+        "title": "Selbststudium",
+        "description": "Kontinuierliche Vertiefung meiner Kenntnisse in Security Monitoring, Schwachstellenanalyse und selbst betriebener IT-Infrastruktur."
+    },
+
+    "tags": {
+        "degree": "Bachelor of Science",
+        "inProgress": "Laufendes Studium"
+    }
+    },
+    "label": "Ausgewählte Projekte",
+    "headline": "Von der Theorie zur Praxis.",
+    "description": "Praktische Erfahrungen in IT-Sicherheit, Netzwerktechnik und Softwareentwicklung.",
+    "security": "Cyber Security",
+    "development": "Softwareentwicklung",
+    "details": "Projektdetails",
+    "wazuh": {
+        "description": "Entwicklung eigener Erkennungsregeln und automatisierter Ereigniskorrelation für ein Wazuh-SIEM-System.",
+        "learned": "Analyse von Sicherheitsereignissen, Erstellung eigener XML-Regeln und automatisierte Verarbeitung von Sicherheitsmeldungen mit Python."
+    },
+    "scanner": {
+        "description": "Multithreaded Network Scanner zur Erkennung offener TCP-Ports mit JSON-Export und automatisierten Tests.",
+        "learned": "TCP/IP-Kommunikation, Socket-Programmierung, Multithreading, Fehlerbehandlung und automatisierte Unit-Tests mit pytest."
+    },
+    "homelab": {
+        "description": "Selbst betriebene Serverinfrastruktur auf einem Raspberry Pi mit Docker, DNS-Filterung und Cloudflare Tunnel.",
+        "learned": "Linux-Administration, Containerisierung, Netzwerkkonfiguration, DNS-Verwaltung und Wartung selbst betriebener Dienste."
+    },
+    "owasp": {
+        "description": "Analyse von Webanwendungsschwachstellen in einer kontrollierten OWASP-Juice-Shop-Testumgebung.",
+        "learned": "Analyse von HTTP-Anfragen, Authentifizierung, JWT-Tokens, Zugriffskontrollen und Webanwendungsschwachstellen mit Burp Suite."
+    }
+    },
     "startsite": {
             "subtitle": "Cyber-Security-Student",
             "description": "Security Monitoring · Netzwerksicherheit · Softwareentwicklung",
             "specialization": "Linux · Python · SIEM · Netzwerke"
         },
     "myWork": {
-        "myWork": "Meine Arbeit",
+        "myWork": "Projekte",
         "About": "Über das Projekt",
         "text1-Project1": "Task-Manager inspiriert vom Kanban-System. Erstellen und Organisieren von Aufgaben mit Drag-and-Drop-Funktionen, Zuweisung von Benutzern und Kategorien.",
         "technologies": "Verwendete Technologien",

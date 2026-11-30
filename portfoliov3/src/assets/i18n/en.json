@@ -1,12 +1,69 @@
 {
+    "projects": {
+      "learning": {
+    "title": "Education",
+    "label": "Education & Continuous Learning",
+    "headline": "Always learning. Always improving.",
+    "description": "Combining academic knowledge with practical experience in cyber security.",
+    "nextSection": "Go to contact section",
 
+    "university": {
+        "category": "Academic Education",
+        "description": "Bachelor's degree studies focusing on IT security, networking, cryptography and operating systems."
+    },
+
+    "tryhackme": {
+        "category": "Practical Training",
+        "institution": "Hands-on Security Labs",
+        "description": "Practical CTF challenges, network analysis, Linux, enumeration and penetration testing fundamentals."
+    },
+
+    "development": {
+        "category": "Software Development",
+        "description": "Hands-on training in modern web development, programming and the implementation of software projects."
+    },
+
+    "independent": {
+        "category": "Self-directed Learning",
+        "title": "Independent Learning",
+        "description": "Continuously expanding my knowledge of security monitoring, vulnerability analysis and self-hosted IT infrastructure."
+    },
+
+    "tags": {
+        "degree": "Bachelor of Science",
+        "inProgress": "In Progress"
+    }
+    },
+    "label": "Selected Projects",
+    "headline": "From theory to practice.",
+    "description": "Hands-on experience in cyber security, networking and software development.",
+    "security": "Cyber Security",
+    "development": "Software Development",
+    "details": "Project Details",
+    "wazuh": {
+        "description": "Development of custom detection rules and automated event correlation for a Wazuh SIEM environment.",
+        "learned": "Security event analysis, custom XML detection rules and automated security alert processing with Python."
+    },
+    "scanner": {
+        "description": "Multithreaded network scanner for detecting open TCP ports, featuring JSON reporting and automated tests.",
+        "learned": "TCP/IP communication, socket programming, multithreading, error handling and automated unit testing with pytest."
+    },
+    "homelab": {
+        "description": "Self-hosted Raspberry Pi infrastructure using Docker, DNS filtering and Cloudflare Tunnel.",
+        "learned": "Linux administration, containerization, network configuration, DNS management and maintenance of self-hosted services."
+    },
+    "owasp": {
+        "description": "Web application vulnerability analysis in a controlled OWASP Juice Shop security lab.",
+        "learned": "Analysis of HTTP requests, authentication, JWT tokens, access controls and web application vulnerabilities using Burp Suite."
+    }
+    },
     "startsite": {
            "subtitle": "Cyber Security Student",
            "description": "Security Monitoring · Network Security · Software Development",
            "specialization": "Linux · Python · SIEM · Networking"
         }, 
     "myWork": {
-        "myWork": "My Work",
+        "myWork": "Projects",
         "About": "About the project",
         "text1-Project1": "Task manager inspired by the Kanban System. Create and Organize tasks using drag and drop functions, assign users and categories.",
         "technologies": "Technologies I have used",

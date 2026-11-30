@@ -1,20 +1,65 @@
+<section id="reference" class="content fontQuantico scroll_smooth">
+  <div class="container">
+    <h2 class="section-title">
+      {{ "learning.title" | translate }}
+    </h2>
 
+    <div class="learning-content">
+      <div class="section-intro">
+        <span class="eyebrow">
+          {{ "learning.label" | translate }}
+        </span>
 
-<div id="reference" class="container fontQuantico">
-  <div class="contant">
-    <div class="reference">{{'reference.reference' | translate}}</div>
-    <div class="text_content">
-      <span class="text1">{{'reference.headline' | translate}}</span>
-      <span class="text2">{{'reference.subline' | translate}}</span>
+        <h2>
+          {{ "learning.headline" | translate }}
+        </h2>
+
+        <p>
+          {{ "learning.description" | translate }}
+        </p>
+      </div>
+
+      <div class="learning-grid">
+        @for (item of learningItems; track item.id) {
+          <article class="learning-card">
+            <div class="card-header">
+              <span class="category">
+                {{ item.category | translate }}
+              </span>
+
+              <span class="number">
+                {{ item.number }}
+              </span>
+            </div>
+
+            <h3>{{ item.title | translate }}</h3>
+
+            <span class="institution">
+              {{ item.institution | translate }}
+            </span>
+
+            <p class="description">
+              {{ item.description | translate }}
+            </p>
+
+            <div class="technology-list">
+              @for (technology of item.technologies; track technology) {
+                <span class="technology-tag">
+                  {{ technology | translate }}
+                </span>
+              }
+            </div>
+          </article>
+        }
+      </div>
     </div>
-    <app-comments class="comments_container" #commentsComponent></app-comments>
-    <a href="javascript:void(0)" (click)="slideToComment(0)">
-      <a href="#contact"><img class="arrow"  src="assets/img/Arrow to switch the sections.png" alt=""></a>
+
+    <a
+      href="#contact"
+      class="section-arrow"
+      [attr.aria-label]="'learning.nextSection' | translate"
+    >
+      <img src="assets/img/Arrow to switch the sections.png" alt="" />
     </a>
-    <div class="page">
-      <a class="switchpage" href="javascript:void(0)" (click)="slideToComment(0)"></a>
-      <a class="switchpage" href="javascript:void(0)" (click)="slideToComment(1)"></a>
-      <a class="switchpage" href="javascript:void(0)" (click)="slideToComment(2)"></a>
-    </div>
   </div>
-</div>
+</section>
