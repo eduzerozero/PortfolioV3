@@ -1,26 +1,23 @@
-import { AfterViewInit, Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { AfterViewInit, Component, ChangeDetectionStrategy } from '@angular/core';
+
 import { RouterOutlet } from '@angular/router';
-import { MaincontentComponent } from './maincontent/maincontent.component';
+
 import { HeaderComponent } from './header/header.component';
-import { SharedComponent } from './shared/shared.component';
+
 import { FooterComponent } from './shared/footer/footer.component';
 import { TranslateModule } from '@ngx-translate/core';
 
 @Component({
-  selector: 'app-root',
-  standalone: true,
-  imports: [
-    CommonModule,
+    selector: 'app-root',
+    imports: [
     RouterOutlet,
-    MaincontentComponent,
     HeaderComponent,
-    SharedComponent,
     FooterComponent,
-    TranslateModule,
-  ],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.scss'
+    TranslateModule
+],
+    templateUrl: './app.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './app.component.scss'
 })
 export class AppComponent implements AfterViewInit{
   title = 'portfoliov3';

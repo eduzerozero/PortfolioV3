@@ -1,14 +1,12 @@
-import { Component } from '@angular/core';
-import { FooterComponent } from './footer/footer.component';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
+
 
 @Component({
-  selector: 'app-shared',
-  standalone: true,
-  imports: [
-    FooterComponent
-  ],
-  templateUrl: './shared.component.html',
-  styleUrl: './shared.component.scss'
+    selector: 'app-shared',
+    imports: [],
+    templateUrl: './shared.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './shared.component.scss'
 })
 export class SharedComponent {
 

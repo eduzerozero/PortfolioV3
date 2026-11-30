@@ -1,9 +1,9 @@
-@import '../../styles.scss';
+@use '../../styles/index' as *;
 
-.container_footer{
-      
-        background-color: black !important;
-    
+.container_footer {
+
+    background-color: black !important;
+
 }
 
 .imprint_container {
@@ -29,10 +29,12 @@
     gap: 10px;
     justify-content: center;
     align-items: center;
+
     >a {
         text-decoration: none;
         color: white;
         cursor: pointer;
+
         &:hover {
             color: $prime;
         }

@@ -1,59 +1,104 @@
+<div class="projects-content">
+  <div class="section-intro">
+    <span class="eyebrow">
+      {{ "projects.label" | translate }}
+    </span>
 
-<div *ngFor="let project of translatedComments; trackBy: trackComment" class="contant hidden">
-    <div class="top">
-        <div class="top_contant">
-            <span class="number">{{ project.number }}</span>
-            <span class="headline">Project {{ project.name }}</span>
+    <h2>{{ "projects.headline" | translate }}</h2>
+
+    <p>{{ "projects.description" | translate }}</p>
+  </div>
+
+  <div class="category-filter">
+    <button
+      type="button"
+      [class.active]="activeCategory === 'security'"
+      [attr.aria-pressed]="activeCategory === 'security'"
+      (click)="setCategory('security')"
+    >
+      {{ "projects.security" | translate }}
+    </button>
+
+    <button
+      type="button"
+      [class.active]="activeCategory === 'development'"
+      [attr.aria-pressed]="activeCategory === 'development'"
+      (click)="setCategory('development')"
+    >
+      {{ "projects.development" | translate }}
+    </button>
+  </div>
+
+  <div class="projects-grid">
+    @for (project of filteredProjects; track project.id) {
+      <article class="project-card">
+        <div class="card-header">
+          <span class="specialization">
+            {{ project.specialization }}
+          </span>
+
+          <span class="project-number">
+            {{ project.number }}
+          </span>
         </div>
-    </div>
 
+        <h3>{{ project.name }}</h3>
 
-    <div class="main">
-        <div class="container">
-            <div class="mid">
-                <div class="text_left">
-                    <div class="main_text">
-                        <div class="point"></div>
-                        <div class="text">
-                            <div class="headline">
-                                <span class="title">{{ 'myWork.About' | translate }}</span>
-                                <div class="subline">{{ project.text }}</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="main_text target3">
-                        <div class="point"></div>
-                        <div class="text">
-                            <div class="headline">
-                                <span class="title">{{ 'myWork.technologies' | translate }}</span>
-                                <div class="subline">{{ project.technologies }}</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <p class="project-description">
+          {{ project.description | translate }}
+        </p>
 
-            <div class="project_img">
-                <img [src]="project.img" alt="{{ project.name }}">
-                <div class="btn">
-                    <a [href]="project.gitHub" target="_blank" class="myButton">GitHub</a>
-                    <a [href]="project.liveTest" target="_blank" class="secondButton">Live Test</a>
-                </div>
-            </div>
+        @if (project.image) {
+          <img
+            class="project-image"
+            [src]="project.image"
+            [alt]="project.name"
+            loading="lazy"
+          />
+        }
+
+        <div class="technologies">
+          @for (technology of project.technologies; track technology) {
+            <span class="technology-tag">
+              {{ technology }}
+            </span>
+          }
         </div>
 
-        <div class="bottom_text target3">
-            <div class="point"></div>
-            <div class="text_content">
-                <div class="bottom_headline">
-                    <span class="title">{{ 'myWork.learned' | translate }}</span>
-                    <div class="subline">{{ project.learned }}</div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <input type="checkbox" id="toggle-{{project.number}}" class="expent-btn">
-    <label for="toggle-{{project.number}}" class="show-more">
-        <img src="./assets/img/Polygon 3.png" alt="">
-    </label>
+        <details class="project-details">
+          <summary>
+            {{ "projects.details" | translate }}
+          </summary>
+
+          <p>{{ project.learned | translate }}</p>
+        </details>
+
+        @if (project.github || project.liveTest) {
+          <div class="project-links">
+            @if (project.github) {
+              <a
+                [href]="project.github"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="github-link"
+              >
+                GitHub ↗
+              </a>
+            }
+
+            @if (project.liveTest) {
+              <a
+                [href]="project.liveTest"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="live-link"
+              >
+                Live Demo ↗
+              </a>
+            }
+          </div>
+        }
+      </article>
+    }
+  </div>
 </div>

@@ -1,17 +1,15 @@
-import { Component } from '@angular/core';
-import { FooterComponent } from '../shared/footer/footer.component';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
+
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 
 @Component({
-  selector: 'app-imprint',
-  standalone: true,
-  imports: [
-    FooterComponent,
-    TranslateModule
-  ],
-  templateUrl: './imprint.component.html',
-  styleUrls: ['./imprint.component.scss', '../shared/footer/footer.component.scss']
-
+    selector: 'app-imprint',
+    imports: [
+        TranslateModule
+    ],
+    templateUrl: './imprint.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrls: ['./imprint.component.scss', '../shared/footer/footer.component.scss']
 })
 export class ImprintComponent {
   constructor(private translate: TranslateService) {

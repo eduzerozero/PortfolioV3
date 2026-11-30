@@ -1,3 +1,4 @@
+import { TranslateModule } from '@ngx-translate/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { PolicyComponent } from './policy.component';
@@ -8,7 +9,7 @@ describe('PolicyComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [PolicyComponent]
+      imports: [PolicyComponent, TranslateModule.forRoot()]
     })
     .compileComponents();
     

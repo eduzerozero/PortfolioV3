@@ -1,4 +1,4 @@
-@import '../../../styles.scss';
+@use '../../../styles/index' as *;
 
 .container {
     height: 100%;
@@ -112,16 +112,17 @@
 
 @media (max-height: 850px) {
     .container {
-       >.contant {
-        gap: 110px !important;
-       }
+        >.contant {
+            gap: 110px !important;
+        }
     }
-  }
+}
 
 @media (max-width: 900px) {
     .contactme {
         display: flex;
     }
+
     .contant {
         align-items: start !important;
         margin-right: 0px !important;
@@ -130,19 +131,24 @@
         padding: 20px;
         margin-top: 100px;
     }
-    .material{
+
+    .material {
         align-items: start !important;
         gap: 30px !important;
+
         >.text {
             text-align: start !important;
         }
     }
+
     .person_infos {
         align-items: start !important;
     }
+
     .arrow {
         display: none;
     }
+
     .extra_infos {
         display: none !important;
     }
@@ -156,6 +162,6 @@
 
 @media (max-width: 390px) {
     .contactme {
-      font-size: 32px !important;
+        font-size: 32px !important;
     }
-  }
+}

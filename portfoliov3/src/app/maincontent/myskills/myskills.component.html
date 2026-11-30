@@ -1,13 +1,53 @@
-<div id="skills" class="content fontQuantico scroll_smooth">
-    <div class="container">
-        <div class="my_skill target2">{{'myskills.whyme' | translate}}</div>
-        <div class="info_content">
-            <div class="text">{{'myskills.text1' | translate}}</div>
-            <div>
-                <app-icons class="icons-container"></app-icons>
+<section id="skills" class="content fontQuantico scroll_smooth">
+  <div class="container">
+    <h2 class="my_skill target2">
+      {{ "myskills.whyme" | translate }}
+    </h2>
+
+    <div class="info_content">
+      <div class="section-label">
+        {{ "myskills.label" | translate }}
+      </div>
+
+      <h3 class="headline">
+        {{ "myskills.headline" | translate }}
+      </h3>
+
+      <p class="text">
+        {{ "myskills.text1" | translate }}
+      </p>
+
+      <div class="skills-grid">
+        @for (category of skillCategories; track category.number) {
+          <article class="skill-card">
+            <div class="card-header">
+              <span class="card-number">
+                {{ category.number }}
+              </span>
+
+              <h4>{{ category.title | translate }}</h4>
             </div>
-            <div class="extra_text">{{'myskills.text2' | translate}}</div>
-        </div>
-        <a href="#mywork"><img class="arrow" src="assets/img/Arrow to switch the sections.png" alt=""></a>
+
+            <div class="skill-tags">
+              @for (skill of category.skills; track skill) {
+                <span class="skill-tag">
+                  {{ skill }}
+                </span>
+              }
+            </div>
+          </article>
+        }
+      </div>
+
+      <div class="actions">
+        <a href="#mywork" class="project-link">
+          {{ "myskills.projects" | translate }}
+        </a>
+      </div>
     </div>
-</div>
+
+    <a class="arrow" href="#mywork" aria-label="Projects">
+      <img src="assets/img/Arrow to switch the sections.png" alt="" />
+    </a>
+  </div>
+</section>

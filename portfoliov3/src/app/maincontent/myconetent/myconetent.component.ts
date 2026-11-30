@@ -1,18 +1,18 @@
 
 import { HttpClient } from '@angular/common/http';
-import { Component, AfterViewInit } from '@angular/core';
+import { Component, AfterViewInit, ChangeDetectionStrategy } from '@angular/core';
 import { FormsModule, NgForm } from '@angular/forms';
 import { TranslateModule, TranslateService } from "@ngx-translate/core";
 
 @Component({
-  selector: 'app-myconetent',
-  standalone: true,
-  imports: [
-    FormsModule,
-    TranslateModule,
-  ],
-  templateUrl: './myconetent.component.html',
-  styleUrl: './myconetent.component.scss'
+    selector: 'app-myconetent',
+    imports: [
+        FormsModule,
+        TranslateModule,
+    ],
+    templateUrl: './myconetent.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './myconetent.component.scss'
 })
 export class MyconetentComponent implements AfterViewInit {
 

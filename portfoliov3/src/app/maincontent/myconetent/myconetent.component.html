@@ -1,53 +1,111 @@
 <div class="container fontQuantico scroll_smooth target4">
-    <div class="contant">
-        <span class="contactme target4">{{'contactme.contactme' | translate}}</span>
-        <div class="fomular">
-            <div id="feedback" class="feedback d-none">
-                <div class="wrapper"> <svg class="checkmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
-                        <circle class="checkmark__circle" cx="26" cy="26" r="25" fill="none" />
-                        <path class="checkmark__check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8" />
-                    </svg>
-                </div>
-            </div>
-            <form (ngSubmit)='onSubmit(contactForm)' #contactForm="ngForm" class="form">
-
-                <input #name="ngModel" [(ngModel)]="contactData.name" minlength="4" name="name" type="text" id="name"
-                    placeholder="Your name" required>
-                @if(!name.valid && name.touched && !name.disabled) {
-                <span class="warn_text">Please enter a name</span>
-                }
-
-                <input #email="ngModel" [(ngModel)]="contactData.email" name="email" type="email" id="email"
-                    placeholder="Your e-mail" required pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}">
-
-                @if(!email.valid && email.touched && !email.disabled) {
-                <span class="warn_text">Please enter a email</span>
-                }
-
-                <textarea #message="ngModel" [(ngModel)]="contactData.message" name="text" minlength="4" type="message"
-                    id="message" placeholder="Youre message" required></textarea>
-
-                @if(!message.valid && message.touched && !message.disabled) {
-                <span class="warn_text">Please enter a message</span>
-                }
-
-                <div class="privacy_policy">
-                    <div class="checkbox-wrapper-40">
-                        <input id="check" type="checkbox" />
-                        <span class="checkbox"></span>
-                    </div>
-                    <span class="policy_text" aria-labelledby="check" aria-required="true">I've raed the <a
-                            href="policy">privacy policy </a>and agree to the processing of my data as outlined.</span>
-                </div>
-                <input id="submit" class="submit" type="submit" value="Send" disabled>
-            </form>
+  <div class="contant">
+    <span class="contactme target4">{{
+      "contactme.contactme" | translate
+    }}</span>
+    <div class="fomular">
+      <div id="feedback" class="feedback d-none">
+        <div class="wrapper">
+          <svg
+            class="checkmark"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 52 52"
+          >
+            <circle
+              class="checkmark__circle"
+              cx="26"
+              cy="26"
+              r="25"
+              fill="none"
+            />
+            <path
+              class="checkmark__check"
+              fill="none"
+              d="M14.1 27.2l7.1 7.2 16.7-16.8"
+            />
+          </svg>
         </div>
-        <a href="#start"><img class="arrow" src="assets/img/Arrow to switch the sections.png" alt=""></a>
-        <div class="social-medias">
-            <a href="mailto:likeaedu@mail.com"><img src="assets/img/Vector.png" alt=""></a>
-            <a href="https://www.linkedin.com/in/eduard-kammerzel-877b77206/" target="_blank"><img
-                    src="assets/img/Vector2.png" alt=""></a>
-            <a href="https://github.com/xSportlich" target="_blank"><img src="assets/img/Vector3.png" alt=""></a>
+      </div>
+      <form
+        (ngSubmit)="onSubmit(contactForm)"
+        #contactForm="ngForm"
+        class="form"
+      >
+        <input
+          #name="ngModel"
+          [(ngModel)]="contactData.name"
+          minlength="4"
+          name="name"
+          type="text"
+          id="name"
+          placeholder="Your name"
+          required
+        />
+        @if (!name.valid && name.touched && !name.disabled) {
+          <span class="warn_text">Please enter a name</span>
+        }
+
+        <input
+          #email="ngModel"
+          [(ngModel)]="contactData.email"
+          name="email"
+          type="email"
+          id="email"
+          placeholder="Your e-mail"
+          required
+          pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}"
+        />
+
+        @if (!email.valid && email.touched && !email.disabled) {
+          <span class="warn_text">Please enter a email</span>
+        }
+
+        <textarea
+          #message="ngModel"
+          [(ngModel)]="contactData.message"
+          name="text"
+          minlength="4"
+          type="message"
+          id="message"
+          placeholder="Youre message"
+          required
+        ></textarea>
+
+        @if (!message.valid && message.touched && !message.disabled) {
+          <span class="warn_text">Please enter a message</span>
+        }
+
+        <div class="privacy_policy">
+          <div class="checkbox-wrapper-40">
+            <input id="check" type="checkbox" />
+            <span class="checkbox"></span>
+          </div>
+          <span class="policy_text" aria-labelledby="check" aria-required="true"
+            >I've raed the <a href="policy">privacy policy </a>and agree to the
+            processing of my data as outlined.</span
+          >
         </div>
+        <input id="submit" class="submit" type="submit" value="Send" disabled />
+      </form>
     </div>
+    <a href="#start"
+      ><img
+        class="arrow"
+        src="assets/img/Arrow to switch the sections.png"
+        alt=""
+    /></a>
+    <div class="social-medias">
+      <a href="mailto:likeaedu@mail.com"
+        ><img src="assets/img/Vector.png" alt=""
+      /></a>
+      <a
+        href="https://www.linkedin.com/in/eduard-kammerzel-877b77206/"
+        target="_blank"
+        ><img src="assets/img/Vector2.png" alt=""
+      /></a>
+      <a href="https://github.com/eduzerozero" target="_blank"
+        ><img src="assets/img/Vector3.png" alt=""
+      /></a>
+    </div>
+  </div>
 </div>

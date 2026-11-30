@@ -1,108 +1,114 @@
+import { Component } from '@angular/core';
+import { TranslateModule } from '@ngx-translate/core';
 
+type ProjectCategory = 'security' | 'development';
 
-import { CommonModule } from '@angular/common';
-import { Component, AfterViewInit, OnInit } from '@angular/core';
-import { TranslateModule, TranslateService } from '@ngx-translate/core';
+interface Project {
+  id: string;
+  number: string;
+  name: string;
+  category: ProjectCategory;
+  specialization: string;
+  description: string;
+  learned: string;
+  technologies: string[];
+  image?: string;
+  github?: string;
+  liveTest?: string;
+}
 
 @Component({
   selector: 'app-projects',
-  standalone: true,
-  imports: [
-    TranslateModule,
-    CommonModule
-  ],
+  imports: [TranslateModule],
   templateUrl: './projects.component.html',
-  styleUrls: ['./projects.component.scss'],
+  styleUrl: './projects.component.scss',
 })
-export class ProjectsComponent implements OnInit, AfterViewInit {
+export class ProjectsComponent {
+  activeCategory: ProjectCategory = 'security';
 
-  translatedComments: any[] = [];
-
-  constructor(private translate: TranslateService) {}
-
-  ngOnInit() {
-    this.translate.onLangChange.subscribe(() => {
-      this.translateComments();
-    });
-  
-    this.translateComments();
-  }
-
-  ngAfterViewInit() {
-    this.translateComments().then(() => {
-      setTimeout(() => {
-        this.animationx();
-      }, 0);
-    });
-  }
-
-  animationx() {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('show');
-        } else {
-          entry.target.classList.remove('show');
-        }
-      });
-    });
-  
-    const hiddenElements = document.querySelectorAll('.hidden');
-    hiddenElements.forEach((el) => observer.observe(el));
-  }
-
-  projects = [
+  readonly projects: Project[] = [
     {
-      number: 1,
-      name: 'Join',
-      aboutTheProject: 'myWork.text1-Project1',
-      TechnologiesIHaveUsed: 'JavaScript, HTML, CSS, Firebase, GIT',
-      WhatIHaveLearned: 'myWork.text3-Project1',
-      img: 'assets/img/Property 1=Jon Hover.png',
-      liveTest: 'http://eduard-kammerzel.de/Join2/',
-      gitHub: 'https://github.com/Sanorea/Join'
+      id: 'wazuh-siem',
+      number: '01',
+      name: 'Wazuh SIEM',
+      category: 'security',
+      specialization: 'Detection Engineering',
+      description: 'projects.wazuh.description',
+      learned: 'projects.wazuh.learned',
+      technologies: ['Wazuh', 'SIEM', 'Python', 'Linux', 'XML'],
     },
     {
-      number: 2,
+      id: 'network-scanner',
+      number: '02',
+      name: 'Python Network Scanner',
+      category: 'security',
+      specialization: 'Network Security',
+      description: 'projects.scanner.description',
+      learned: 'projects.scanner.learned',
+      technologies: ['Python', 'Sockets', 'Multithreading', 'JSON', 'pytest'],
+      github: 'https://github.com/eduzerozero/python-network-scanner',
+    },
+    {
+      id: 'homelab',
+      number: '03',
+      name: 'Cyber Security Homelab',
+      category: 'security',
+      specialization: 'Infrastructure Security',
+      description: 'projects.homelab.description',
+      learned: 'projects.homelab.learned',
+      technologies: [
+        'Linux',
+        'Docker',
+        'Raspberry Pi',
+        'Pi-hole',
+        'Cloudflare',
+        'Portainer',
+      ],
+      github: 'https://github.com/eduzerozero/cybersecurity-homelab',
+    },
+    {
+      id: 'owasp-juice-shop',
+      number: '04',
+      name: 'OWASP Juice Shop',
+      category: 'security',
+      specialization: 'Web Application Security',
+      description: 'projects.owasp.description',
+      learned: 'projects.owasp.learned',
+      technologies: ['OWASP', 'Burp Suite', 'Kali Linux', 'Nmap', 'Docker'],
+    },
+    {
+      id: 'join',
+      number: '01',
+      name: 'Join',
+      category: 'development',
+      specialization: 'Web Development',
+      description: 'myWork.text1-Project1',
+      learned: 'myWork.text3-Project1',
+      technologies: ['JavaScript', 'HTML', 'CSS', 'Firebase', 'Git'],
+      image: 'assets/img/Property 1=Jon Hover.png',
+      github: 'https://github.com/Sanorea/Join',
+    },
+    {
+      id: 'mafia-5',
+      number: '02',
       name: 'Mafia 5',
-      aboutTheProject: 'myWork2.text1-Project1',
-      TechnologiesIHaveUsed: 'JavaScript, HTML, CSS',
-      WhatIHaveLearned: 'myWork2.text3-Project1',
-      img: 'assets/img/mafia.png',
-      liveTest: 'http://f016f311@eduard-kammerzel.de/Gangaster-game/index.html',
-      gitHub: 'https://github.com/xSportlich/Gangster-Game'
-    }
+      category: 'development',
+      specialization: 'Game Development',
+      description: 'myWork2.text1-Project1',
+      learned: 'myWork2.text3-Project1',
+      technologies: ['JavaScript', 'HTML', 'CSS'],
+      image: 'assets/img/mafia.png',
+      github: 'https://github.com/xSportlich/Gangster-Game',
+    },
   ];
 
-  trackComment(index: number, comment: any) {
-    return comment.name; 
+  get filteredProjects(): Project[] {
+    return this.projects.filter(
+      (project) => project.category === this.activeCategory,
+    );
   }
 
-  async translateComments() {
-    const translationPromises = this.projects.map(async (comment) => {
-      try {
-        const translatedAboutTheProject = await this.translate.get(comment.aboutTheProject).toPromise();
-        const translatedTechnologies = await this.translate.get(comment.TechnologiesIHaveUsed).toPromise();
-        const translatedLearned = await this.translate.get(comment.WhatIHaveLearned).toPromise();
-
-        return { 
-          ...comment, 
-          text: translatedAboutTheProject,
-          technologies: translatedTechnologies,
-          learned: translatedLearned
-        };
-      } catch (err) {
-        return { 
-          ...comment, 
-          text: comment.aboutTheProject, 
-          technologies: comment.TechnologiesIHaveUsed, 
-          learned: comment.WhatIHaveLearned
-        };
-      }
-    });
-
-    this.translatedComments = await Promise.all(translationPromises);
+  setCategory(category: ProjectCategory): void {
+    this.activeCategory = category;
   }
 }
-
-

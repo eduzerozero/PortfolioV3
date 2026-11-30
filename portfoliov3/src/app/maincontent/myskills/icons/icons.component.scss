@@ -1,4 +1,4 @@
-@import '../../../../styles.scss';
+@use '../../../../styles/index' as *;
 
 .icons {
     display: flex;
@@ -17,6 +17,7 @@
     align-items: center;
     flex-direction: column;
     gap: 10px;
+
     >.text {
         color: white;
         font-size: 18px;
@@ -32,6 +33,7 @@
     .hover_effect {
         height: 45px;
     }
+
     .text {
         display: none !important;
     }

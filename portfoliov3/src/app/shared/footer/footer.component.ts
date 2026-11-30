@@ -1,18 +1,18 @@
 
-import { Component, OnInit, HostListener } from '@angular/core';
+import { Component, OnInit, HostListener, ChangeDetectionStrategy } from '@angular/core';
 import { Router, NavigationEnd } from '@angular/router';
 import { CommonModule } from '@angular/common';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 
 @Component({
-  selector: 'app-footer',
-  standalone: true,
-  imports: [
-    CommonModule,
-    TranslateModule
-  ],
-  templateUrl: './footer.component.html',
-  styleUrls: ['./footer.component.scss']
+    selector: 'app-footer',
+    imports: [
+        CommonModule,
+        TranslateModule
+    ],
+    templateUrl: './footer.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrls: ['./footer.component.scss']
 })
 export class FooterComponent implements OnInit {
   isImprintPage = false;

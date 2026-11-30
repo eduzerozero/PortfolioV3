@@ -1,14 +1,12 @@
-import { CommonModule } from '@angular/common';
-import { Component } from '@angular/core';
+
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
-  selector: 'app-icons',
-  standalone: true,
-  imports: [
-    CommonModule
-  ],
-  templateUrl: './icons.component.html',
-  styleUrl: './icons.component.scss'
+    selector: 'app-icons',
+    imports: [],
+    templateUrl: './icons.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './icons.component.scss'
 })
 export class IconsComponent {
 

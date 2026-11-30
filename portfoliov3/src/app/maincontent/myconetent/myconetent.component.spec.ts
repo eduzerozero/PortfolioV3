@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { TranslateModule } from '@ngx-translate/core';
 
 import { MyconetentComponent } from './myconetent.component';
 
@@ -8,10 +9,9 @@ describe('MyconetentComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [MyconetentComponent]
-    })
-    .compileComponents();
-    
+      imports: [MyconetentComponent, TranslateModule.forRoot()],
+    }).compileComponents();
+
     fixture = TestBed.createComponent(MyconetentComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
