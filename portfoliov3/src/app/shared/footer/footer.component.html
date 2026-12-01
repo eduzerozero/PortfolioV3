@@ -1,12 +1,28 @@
-<footer id="contact" class="container_footer fontQuantico"
-  [ngClass]="{ 'imprint-footer': isImprintPage || isPolicyPage || isScreenSmall }">
+<footer
+  id="footer"
+  class="container_footer fontQuantico"
+  [ngClass]="{
+    'imprint-footer': isImprintPage || isPolicyPage || isScreenSmall,
+  }"
+>
   @if (isImprintPage || isPolicyPage || isScreenSmall) {
     <div class="footer_imprint">
-      <img src="./assets/img/Eduard_Kammerzel_Logo.png" alt="Eduard Kammerzel Logo">
+      <img
+        src="./assets/img/Eduard_Kammerzel_Logo.png"
+        alt="Eduard Kammerzel Logo"
+      />
       <span class="text">Eduard Kammerzel 2024</span>
       <div class="footer-extra">
-        <span><a class="Legal_notice" href="imprint" >{{'letuswork.legalnotice' | translate}}</a></span>
-        <span><a class="privacy_policy" href="policy" >{{'letuswork.privaci' | translate}}</a></span>
+        <span
+          ><a class="Legal_notice" href="imprint">{{
+            "letuswork.legalnotice" | translate
+          }}</a></span
+        >
+        <span
+          ><a class="privacy_policy" href="policy">{{
+            "letuswork.privaci" | translate
+          }}</a></span
+        >
       </div>
     </div>
   }
