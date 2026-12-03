@@ -105,6 +105,21 @@
           }
         </div>
 
+        <!-- Honeypot spam protection -->
+
+        <div class="contact-website" aria-hidden="true">
+          <label for="contact-website">Website</label>
+
+          <input
+            id="contact-website"
+            name="website"
+            type="text"
+            [(ngModel)]="contactData.website"
+            autocomplete="off"
+            tabindex="-1"
+          />
+        </div>
+
         <!-- Privacy policy -->
 
         <div class="privacy-policy">

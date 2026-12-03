@@ -7,12 +7,19 @@ import {
 } from '@angular/core';
 import { FormsModule, NgForm } from '@angular/forms';
 import { TranslateModule } from '@ngx-translate/core';
-import { finalize } from 'rxjs';
+import { finalize, timeout } from 'rxjs';
 
 interface ContactData {
   name: string;
   email: string;
   message: string;
+  website: string;
+}
+
+interface ContactResponse {
+  success: boolean;
+  message?: string;
+  error?: string;
 }
 
 @Component({
@@ -27,6 +34,7 @@ export class MyconetentComponent implements AfterViewInit, OnDestroy {
     name: '',
     email: '',
     message: '',
+    website: '',
   };
 
   privacyAccepted = false;
@@ -50,6 +58,7 @@ export class MyconetentComponent implements AfterViewInit, OnDestroy {
       name: this.contactData.name.trim(),
       email: this.contactData.email.trim(),
       message: this.contactData.message.trim(),
+      website: this.contactData.website,
     };
 
     this.submitSuccess = false;
@@ -69,16 +78,20 @@ export class MyconetentComponent implements AfterViewInit, OnDestroy {
     this.isSubmitting = true;
 
     this.http
-      .post(this.endpoint, payload, {
-        responseType: 'text',
-      })
+      .post<ContactResponse>(this.endpoint, payload)
       .pipe(
+        timeout(30000),
         finalize(() => {
           this.isSubmitting = false;
         }),
       )
       .subscribe({
-        next: () => {
+        next: (response) => {
+          if (response?.success !== true) {
+            this.submitError = true;
+            return;
+          }
+
           this.submitSuccess = true;
 
           form.resetForm();
@@ -87,6 +100,7 @@ export class MyconetentComponent implements AfterViewInit, OnDestroy {
             name: '',
             email: '',
             message: '',
+            website: '',
           };
 
           this.privacyAccepted = false;

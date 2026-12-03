@@ -21,6 +21,7 @@ describe('MyconetentComponent', () => {
     name: 'Test User',
     email: 'test@example.com',
     message: 'This is a valid test message.',
+    website: '',
   };
 
   beforeEach(async () => {
@@ -64,22 +65,20 @@ describe('MyconetentComponent', () => {
     expect(component.submitSuccess).toBeFalse();
   });
 
-  it('should reject invalid email addresses', async () => {
+  it('should reject submissions without privacy consent', async () => {
     await fillValidForm();
 
-    component.contactData.email = 'invalid-email';
+    component.privacyAccepted = false;
 
     fixture.detectChanges();
     await fixture.whenStable();
-
-    expect(form.controls['email'].invalid).toBeTrue();
 
     component.onSubmit(form);
 
     httpMock.expectNone(endpoint);
 
-    expect(component.isSubmitting).toBeFalse();
     expect(component.submitSuccess).toBeFalse();
+    expect(component.isSubmitting).toBeFalse();
   });
 
   it('should reject invalid email addresses', async () => {
@@ -125,7 +124,10 @@ describe('MyconetentComponent', () => {
     expect(request.request.body).toEqual(validData);
     expect(component.isSubmitting).toBeTrue();
 
-    request.flush('Message sent');
+    request.flush({
+      success: true,
+      message: 'Nachricht wurde versendet',
+    });
 
     expect(component.submitSuccess).toBeTrue();
     expect(component.isSubmitting).toBeFalse();
@@ -142,24 +144,11 @@ describe('MyconetentComponent', () => {
     expect(requests.length).toBe(1);
 
     requests.forEach((request) => {
-      request.flush('Message sent');
+      request.flush({
+        success: true,
+        message: 'Nachricht wurde versendet',
+      });
     });
-  });
-
-  it('should reset the form after successful submission', async () => {
-    await fillValidForm();
-
-    component.onSubmit(form);
-
-    const request = httpMock.expectOne(endpoint);
-
-    request.flush('Message sent');
-
-    expect(component.contactData.name).toBe('');
-    expect(component.contactData.email).toBe('');
-    expect(component.contactData.message).toBe('');
-    expect(component.privacyAccepted).toBeFalse();
-    expect(component.submitSuccess).toBeTrue();
   });
 
   it('should handle server errors without losing input', async () => {
@@ -176,6 +165,99 @@ describe('MyconetentComponent', () => {
 
     expect(component.submitError).toBeTrue();
     expect(component.submitSuccess).toBeFalse();
+    expect(component.isSubmitting).toBeFalse();
+    expect(component.contactData).toEqual(validData);
+  });
+
+  it('should include the honeypot field in the request', async () => {
+    await fillValidForm();
+
+    component.contactData.website = 'https://example.com';
+
+    component.onSubmit(form);
+
+    const request = httpMock.expectOne(endpoint);
+
+    expect(request.request.body.website).toBe('https://example.com');
+
+    request.flush({
+      success: true,
+      message: 'Nachricht wurde versendet',
+    });
+
+    expect(component.contactData.website).toBe('');
+  });
+
+  it('should reject unsuccessful JSON responses', async () => {
+    await fillValidForm();
+
+    component.onSubmit(form);
+
+    const request = httpMock.expectOne(endpoint);
+
+    request.flush({
+      success: false,
+      error: 'Mail delivery failed',
+    });
+
+    expect(component.submitSuccess).toBeFalse();
+    expect(component.submitError).toBeTrue();
+    expect(component.isSubmitting).toBeFalse();
+    expect(component.contactData).toEqual(validData);
+  });
+  it('should reject empty server responses', async () => {
+    await fillValidForm();
+
+    component.onSubmit(form);
+
+    const request = httpMock.expectOne(endpoint);
+
+    request.flush(null, {
+      status: 200,
+      statusText: 'OK',
+    });
+
+    expect(component.submitSuccess).toBeFalse();
+    expect(component.submitError).toBeTrue();
+    expect(component.isSubmitting).toBeFalse();
+    expect(component.contactData).toEqual(validData);
+  });
+
+  it('should reset the form after successful submission', async () => {
+    await fillValidForm();
+
+    component.onSubmit(form);
+
+    const request = httpMock.expectOne(endpoint);
+
+    request.flush({
+      success: true,
+      message: 'Nachricht wurde versendet',
+    });
+
+    expect(component.contactData.name).toBe('');
+    expect(component.contactData.email).toBe('');
+    expect(component.contactData.message).toBe('');
+    expect(component.contactData.website).toBe('');
+    expect(component.privacyAccepted).toBeFalse();
+    expect(component.submitSuccess).toBeTrue();
+    expect(component.submitError).toBeFalse();
+    expect(component.isSubmitting).toBeFalse();
+  });
+
+  it('should reject non-boolean success values', async () => {
+    await fillValidForm();
+
+    component.onSubmit(form);
+
+    const request = httpMock.expectOne(endpoint);
+
+    request.flush({
+      success: 'true',
+    });
+
+    expect(component.submitSuccess).toBeFalse();
+    expect(component.submitError).toBeTrue();
     expect(component.isSubmitting).toBeFalse();
     expect(component.contactData).toEqual(validData);
   });
