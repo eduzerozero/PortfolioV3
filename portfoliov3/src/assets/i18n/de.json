@@ -23,11 +23,15 @@
                                    "learned":  "Analyse von HTTP-Anfragen, Authentifizierung, JWT-Tokens, Zugriffskontrollen und Webanwendungsschwachstellen mit Burp Suite."
                                }
                  },
-    "startsite":  {
-                      "subtitle":  "Cyber-Security-Student",
-                      "description":  "Security Monitoring · Netzwerksicherheit · Softwareentwicklung",
-                      "specialization":  "Linux · Python · SIEM · Netzwerke"
-                  },
+    "startsite": {
+                      "subtitle": "Cyber-Security-Student",
+                     "description": "Security Monitoring · Netzwerksicherheit · Softwareentwicklung",
+                    "specialization": "Linux · Python · SIEM · Netzwerke",
+                     "availability": "Offen für berufliche Möglichkeiten",
+                    "greeting": "Hallo, ich bin",
+                    "projectsButton": "Meine Projekte entdecken",
+                    "contactButton": "Kontakt aufnehmen"
+                 },
     "myWork":  {
                    "myWork":  "Projekte",
                    "About":  "Über das Projekt",
@@ -47,11 +51,13 @@
                     "text3-Project1":  "Der Fokus bei Mafia 5 liegt auf objektorientierter, klassenbasierter Programmierung, um ein gut gestaltetes Spiel mit komplexen Aufgaben wie Kollisionsdetektion zu entwickeln."
                 },
     "header":  {
-                   "contact":  "Kontakt",
-                   "mywork":  "Projekte",
-                   "skills":  "Kenntnisse",
-                   "whyme":  "Über mich"
-               },
+                    "home": "Startseite",
+                    "whyme": "Über mich",
+                    "skills": "Kenntnisse",
+                    "mywork": "Projekte",
+                    "education": "Bildung",
+                    "contact": "Kontakt"
+},
     "whyme":  {
                   "whyme":  "Über mich",
                   "label":  "LERNE MICH KENNEN",

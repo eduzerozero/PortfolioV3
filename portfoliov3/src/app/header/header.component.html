@@ -1,26 +1,68 @@
-<div class="header-content fontQuantico scroll_smooth">
-    <a class="logo" href=""><img src="assets/img/Eduard_Kammerzel_Logo.png" alt=""></a>
-    <img (click)="openBurgerMenu()" class="burger_menu" src="assets/img/burger menu.png" alt="">
-    <div id="burger_menu" class="open_menu responsov_menu">
-        <div class="content" id="burger_menu">
-            <img (click)="openBurgerMenu()" class="img" src="assets/img/xpng.png" alt="">
-            <div class="container">
-                <a (click)="openBurgerMenu()" href="#whyme">Why me</a>
-                <a (click)="openBurgerMenu()" href="#skills">My Skills</a>
-                <a (click)="openBurgerMenu()" href="#mywork">My Work</a>
-                <a (click)="openBurgerMenu()" href="#otherid">Contact me</a>
-                <div class="langueges">
-                    <a (click)="switchLanguegs('de')" >DE</a>
-                    <div class="space-content"></div>
-                    <a (click)="switchLanguegs('en')">EN</a>
-                </div>
-            </div>
-        </div>
+<header class="header-content fontQuantico">
+  <a
+    class="logo"
+    href="#start"
+    aria-label="Eduard Kammerzel – Home"
+    (click)="selectSection('start')"
+  >
+    <img src="assets/img/Eduard_Kammerzel_Logo.png" alt="EK" />
+  </a>
+
+  <button
+    class="burger-menu"
+    type="button"
+    (click)="openBurgerMenu()"
+    [attr.aria-expanded]="mobileMenuOpen"
+    aria-controls="portfolio-navigation"
+    aria-label="Toggle navigation"
+  >
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav
+    id="portfolio-navigation"
+    class="navigation"
+    [class.mobile-open]="mobileMenuOpen"
+    aria-label="Main navigation"
+  >
+    @for (item of navigationItems; track item.id) {
+      <a
+        class="nav-link"
+        [href]="'#' + item.id"
+        [class.active]="activeSection === item.id"
+        [attr.aria-current]="activeSection === item.id ? 'location' : null"
+        (click)="selectSection(item.id)"
+      >
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path [attr.d]="item.icon"></path>
+        </svg>
+
+        <span>{{ item.label | translate }}</span>
+      </a>
+    }
+
+    <div class="mobile-languages">
+      <button type="button" (click)="switchLanguegs('de')">DE</button>
+
+      <span>|</span>
+
+      <button type="button" (click)="switchLanguegs('en')">EN</button>
     </div>
-    <div class="infos">
-        <a id="contact2" class="link" href="#contact">{{'header.contact' | translate}}</a>
-        <a id="work" class="link" href="#mywork">{{'header.mywork' | translate}}</a>
-        <a id="myskills" class="link" href="#skills">{{'header.skills' | translate}}</a>
-        <a id="whyme2" class="link" href="#whyme">{{'header.whyme' | translate}}</a>
-    </div>
-</div>
+  </nav>
+
+  <div class="sidebar-footer">
+    <span class="footer-line"></span>
+    <span>PORTFOLIO</span>
+    <span class="version">VERSION 3.0</span>
+  </div>
+</header>

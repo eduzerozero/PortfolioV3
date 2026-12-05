@@ -1,50 +1,74 @@
-import { AfterViewInit, Component, ChangeDetectionStrategy } from '@angular/core';
+import {
+  AfterViewInit,
+  OnDestroy,
+  Component,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 
 import { RouterOutlet } from '@angular/router';
-
 import { HeaderComponent } from './header/header.component';
-
 import { FooterComponent } from './shared/footer/footer.component';
 import { TranslateModule } from '@ngx-translate/core';
 
 @Component({
-    selector: 'app-root',
-    imports: [
-    RouterOutlet,
-    HeaderComponent,
-    FooterComponent,
-    TranslateModule
-],
-    templateUrl: './app.component.html',
-    changeDetection: ChangeDetectionStrategy.Eager,
-    styleUrl: './app.component.scss'
+  selector: 'app-root',
+  imports: [RouterOutlet, HeaderComponent, FooterComponent, TranslateModule],
+  templateUrl: './app.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
+  styleUrl: './app.component.scss',
 })
-export class AppComponent implements AfterViewInit{
+export class AppComponent implements AfterViewInit, OnDestroy {
   title = 'portfoliov3';
 
+  private scrollContainer: HTMLElement | null = null;
+
+  private readonly handleWheel = (event: WheelEvent): void => {
+    if (
+      !this.scrollContainer ||
+      !event.cancelable ||
+      window.innerWidth <= 900 ||
+      event.ctrlKey
+    ) {
+      return;
+    }
+
+    const target = event.target;
+
+    if (
+      target instanceof Element &&
+      target.closest('input, textarea, select, [contenteditable="true"]')
+    ) {
+      return;
+    }
+
+    if (Math.abs(event.deltaX) >= Math.abs(event.deltaY)) {
+      return;
+    }
+
+    const multiplier =
+      event.deltaMode === 1
+        ? 16
+        : event.deltaMode === 2
+          ? this.scrollContainer.clientWidth
+          : 1;
+
+    event.preventDefault();
+
+    this.scrollContainer.scrollBy({
+      left: event.deltaY * multiplier,
+      behavior: 'instant',
+    });
+  };
 
   ngAfterViewInit(): void {
-    const bodyElement = document.getElementById("scroll");
-    let isScrolling: boolean | number = false; 
+    this.scrollContainer = document.getElementById('scroll');
 
-    if (bodyElement) {
-      bodyElement.addEventListener("wheel", function (e: WheelEvent) {
-        if (isScrolling) {
-          return;
-        }
+    this.scrollContainer?.addEventListener('wheel', this.handleWheel, {
+      passive: false,
+    });
+  }
 
-        isScrolling = true;
-
-        if (e.deltaY > 0) {
-          bodyElement.scrollBy({ left: 520, behavior: 'smooth' });
-        } else {
-          bodyElement.scrollBy({ left: -520, behavior: 'smooth' });
-        }
-
-        setTimeout(() => {
-          isScrolling = false;
-        }, 200);  
-      }, { passive: false });
-    }
+  ngOnDestroy(): void {
+    this.scrollContainer?.removeEventListener('wheel', this.handleWheel);
   }
 }

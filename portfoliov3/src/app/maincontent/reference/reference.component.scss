@@ -290,3 +290,20 @@
         transition: none;
     }
 }
+
+#reference {
+    position: relative;
+}
+
+#reference>.section-next {
+    position: absolute;
+    right: 32px;
+    bottom: 24px;
+    z-index: 2;
+}
+
+@media (max-width: 900px) {
+    #reference>.section-next {
+        display: none;
+    }
+}

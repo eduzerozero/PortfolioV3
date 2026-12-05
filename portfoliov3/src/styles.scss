@@ -114,14 +114,150 @@ body {
 
 
 @media (max-width: 900px) {
-  #scroll {
-    height: 100%;
+
+  html {
+    height: auto;
     overflow-x: hidden;
+    overflow-y: auto;
   }
 
   body {
-    overflow-y: scroll;
-    height: 100%;
-    width: 100% !important;
+    display: block;
+    width: 100%;
+    height: auto;
+    min-height: 100dvh;
+
+    overflow-x: hidden;
+    overflow-y: visible;
   }
+
+  #scroll {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    height: auto;
+    min-height: 100dvh;
+
+    overflow: visible;
+    scroll-snap-type: none;
+  }
+
+  app-maincontent {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    height: auto;
+    min-height: 0;
+
+    overflow: visible;
+  }
+}
+
+// Desktop horizontal scroll navigation
+
+@media (min-width: 901px) {
+  #scroll {
+    scroll-snap-type: x proximity;
+    scroll-padding-left: 172px;
+    scroll-behavior: smooth;
+    scroll-padding-top: 0;
+  }
+
+  #start,
+  #whyme,
+  #skills,
+  #mywork,
+  #reference,
+  #contact {
+    scroll-snap-align: start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  html,
+  #scroll {
+    scroll-behavior: auto;
+  }
+}
+
+/* ========================================
+   Global section navigation
+   ======================================== */
+
+.section-next {
+  position: absolute;
+  right: 32px;
+  bottom: 24px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 48px;
+  height: 48px;
+  box-sizing: border-box;
+
+  color: #b5e93b;
+  background: rgba(181, 233, 59, 0.04);
+  border: 1px solid rgba(181, 233, 59, 0.35);
+  border-radius: 10px;
+
+  text-decoration: none;
+  cursor: pointer;
+  z-index: 2;
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+
+  svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  &:hover {
+    background-color: #b5e93b;
+    border-color: #b5e93b;
+    color: #111111;
+  }
+
+  &:focus-visible {
+    outline: 2px solid #b5e93b;
+    outline-offset: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .section-next {
+    transition: none;
+  }
+}
+
+section:has(> .section-next) {
+  position: relative;
+}
+
+@media (max-width: 900px) {
+  .section-next {
+    display: none;
+  }
+}
+
+// Vertical scrolling for legal pages
+
+body:has(app-policy),
+body:has(app-imprint) {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 100dvh;
+
+  overflow-x: hidden;
+  overflow-y: auto;
+
+  background-color: #111111;
 }

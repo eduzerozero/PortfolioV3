@@ -1,39 +1,99 @@
 @use '../../styles/index' as *;
 
-.container_footer {
-
-    background-color: black !important;
-
+:host {
+    display: block;
 }
 
 .imprint_container {
-    width: 100vw;
-    height: 100vh;
-    background-color: black;
+    width: 100%;
+    min-height: calc(100vh - 140px);
+    box-sizing: border-box;
+
+    padding: 70px 60px 70px 232px;
+
+    background: linear-gradient(135deg,
+            #101110,
+            #171a14,
+            #101110);
+
+    color: white;
 }
 
 .content {
+    max-width: 850px;
+    margin: 0 auto;
+
     display: flex;
-    justify-content: center;
-    align-items: center;
-    color: white;
-    height: 100%;
-    margin-left: 172px;
     flex-direction: column;
-    gap: 20px;
+    gap: 24px;
 }
 
 .langueges {
-    color: white;
     display: flex;
-    gap: 10px;
-    justify-content: center;
     align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
 
-    >a {
-        text-decoration: none;
-        color: white;
+    >a,
+    >button {
+        padding: 0;
+        border: 0;
+        background: transparent;
+        font: inherit;
+        color: #bdbdbd;
         cursor: pointer;
+        text-decoration: none;
+
+        &:hover {
+            color: $prime;
+        }
+
+        &:focus-visible {
+            outline: 2px solid $prime;
+            outline-offset: 4px;
+        }
+    }
+}
+
+.space-content {
+    width: 1px;
+    height: 15px;
+    background: #666;
+}
+
+.imprint {
+    font-size: clamp(36px, 4vw, 58px);
+    font-weight: 700;
+    color: white;
+    margin: 0;
+}
+
+.contact {
+    font-size: 26px;
+    font-weight: 700;
+    color: $prime;
+    margin: 0;
+}
+
+.adress,
+.infos {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    padding: 26px;
+    border: 1px solid rgba(181, 233, 59, 0.2);
+    border-radius: 16px;
+
+    background: rgba(181, 233, 59, 0.035);
+
+    font-size: 16px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+
+    a {
+        color: #d0d0d0;
+        text-decoration: none;
 
         &:hover {
             color: $prime;
@@ -41,44 +101,40 @@
     }
 }
 
-.space-content {
-    border: 1px solid;
-    border-color: white;
-    height: 15px;
-}
-
-.imprint {
-    font-size: 60px;
-}
-
-.adress {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-}
-
-.contact {
-    font-size: 30px;
-}
-
-.infos {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-}
-
 .quelle {
+    color: #999;
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+
     >a {
-        text-decoration: none;
         color: $prime;
+        text-decoration: none;
+
+        &:hover {
+            text-decoration: underline;
+        }
     }
 }
 
 @media (max-width: 900px) {
+    .imprint_container {
+        min-height: auto;
+        padding: 100px 24px 50px;
+    }
+
     .content {
-        margin-left: 0px;
-        text-align: center;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .imprint_container {
+        padding: 90px 16px 40px;
+    }
+
+    .adress,
+    .infos {
+        padding: 20px;
     }
 }
