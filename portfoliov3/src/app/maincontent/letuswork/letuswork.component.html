@@ -1,30 +1,87 @@
-<div id="otherid" class="container fontQuantico">
-    <div class="contant">
-        <span class="contactme">Contact Me</span>
-        <div class="material">
-            <span class="headline">{{'letuswork.text1' | translate}}</span>
-            <div class="text">
-                {{'letuswork.text2' | translate}}
-            </div>
-            <div class="person_infos">
-                <div class="email_info">
-                    <img src="assets/img/mail.png" alt="">
-                    <span class="email">E-mail: likeaedu&#64;gmail.com</span>
-                </div>
-                <div class="tele_info">
-                    <img src="assets/img/icon _phone_.png" alt="">
-                    <span class="tele">Tel: 0176 30666782</span>
-                </div>
-            </div>
-        </div>
-        <div>
-            <a href="#start"><img class="arrow" src="assets/img/Arrow to switch the sections.png" alt=""></a>
-        </div>
+<section id="otherid" class="content fontQuantico">
+  <div class="contact-info">
+    <div class="intro">
+      <span class="eyebrow">
+        {{ "contact.connectLabel" | translate }}
+      </span>
 
-        <div class="extra_infos">
-            <span><a class="Legal_notice" href="imprint" >{{'letuswork.legalnotice' | translate}}</a></span>
-            <span><a class="privacy_policy" href="policy" >{{'letuswork.privaci' | translate}}</a></span>
-            <span>Eduard Kammerzel 2024</span>
-        </div>
+      <h2>{{ "contact.connectTitle" | translate }}</h2>
+
+      <p>{{ "contact.connectDescription" | translate }}</p>
     </div>
-</div>
+
+    <div class="availability">
+      <div class="availability-header">
+        <span class="status-dot"></span>
+        {{ "contact.availability" | translate }}
+      </div>
+
+      <div class="job-tags">
+        <span>Cyber Security</span>
+        <span>IT Support</span>
+
+        <span>
+          {{ "contact.workingStudent" | translate }}
+        </span>
+      </div>
+    </div>
+
+    <div class="contact-links">
+      <div class="location">
+        <span class="location-label">
+          {{ "contact.location" | translate }}
+        </span>
+
+        <span>Alzey, {{ "contact.country" | translate }}</span>
+      </div>
+
+      @for (link of contactLinks; track link.id) {
+        <a
+          class="contact-link"
+          [href]="link.url"
+          [attr.target]="link.external ? '_blank' : null"
+          [attr.rel]="link.external ? 'noopener noreferrer' : null"
+        >
+          <div class="link-icon">
+            <img [src]="link.image" alt="" />
+          </div>
+
+          <div class="link-content">
+            <span class="link-title">
+              {{ link.label }}
+            </span>
+
+            <span class="link-description">
+              {{ link.description | translate }}
+            </span>
+          </div>
+
+          <span class="link-arrow" aria-hidden="true"> ↗ </span>
+        </a>
+      }
+    </div>
+
+    <div class="bottom-content">
+      <a
+        href="#start"
+        class="back-to-top"
+        [attr.aria-label]="'contact.backToTop' | translate"
+      >
+        <span aria-hidden="true">←</span>
+        {{ "contact.backToTop" | translate }}
+      </a>
+
+      <div class="legal-links">
+        <a href="imprint">
+          {{ "letuswork.legalnotice" | translate }}
+        </a>
+
+        <a href="policy">
+          {{ "letuswork.privaci" | translate }}
+        </a>
+      </div>
+
+      <span class="copyright"> © {{ currentYear }} Eduard Kammerzel </span>
+    </div>
+  </div>
+</section>

@@ -1,197 +1,232 @@
 {
-    "projects": {
-      "learning": {
-    "title": "Education",
-    "label": "Education & Continuous Learning",
-    "headline": "Always learning. Always improving.",
-    "description": "Combining academic knowledge with practical experience in cyber security.",
-    "nextSection": "Go to contact section",
-
-    "university": {
-        "category": "Academic Education",
-        "description": "Bachelor's degree studies focusing on IT security, networking, cryptography and operating systems."
-    },
-
-    "tryhackme": {
-        "category": "Practical Training",
-        "institution": "Hands-on Security Labs",
-        "description": "Practical CTF challenges, network analysis, Linux, enumeration and penetration testing fundamentals."
-    },
-
-    "development": {
-        "category": "Software Development",
-        "description": "Hands-on training in modern web development, programming and the implementation of software projects."
-    },
-
-    "independent": {
-        "category": "Self-directed Learning",
-        "title": "Independent Learning",
-        "description": "Continuously expanding my knowledge of security monitoring, vulnerability analysis and self-hosted IT infrastructure."
-    },
-
-    "tags": {
-        "degree": "Bachelor of Science",
-        "inProgress": "In Progress"
-    }
-    },
-    "label": "Selected Projects",
-    "headline": "From theory to practice.",
-    "description": "Hands-on experience in cyber security, networking and software development.",
-    "security": "Cyber Security",
-    "development": "Software Development",
-    "details": "Project Details",
-    "wazuh": {
-        "description": "Development of custom detection rules and automated event correlation for a Wazuh SIEM environment.",
-        "learned": "Security event analysis, custom XML detection rules and automated security alert processing with Python."
-    },
-    "scanner": {
-        "description": "Multithreaded network scanner for detecting open TCP ports, featuring JSON reporting and automated tests.",
-        "learned": "TCP/IP communication, socket programming, multithreading, error handling and automated unit testing with pytest."
-    },
-    "homelab": {
-        "description": "Self-hosted Raspberry Pi infrastructure using Docker, DNS filtering and Cloudflare Tunnel.",
-        "learned": "Linux administration, containerization, network configuration, DNS management and maintenance of self-hosted services."
-    },
-    "owasp": {
-        "description": "Web application vulnerability analysis in a controlled OWASP Juice Shop security lab.",
-        "learned": "Analysis of HTTP requests, authentication, JWT tokens, access controls and web application vulnerabilities using Burp Suite."
-    }
-    },
+    "projects":  {
+                     "label":  "Selected Projects",
+                     "headline":  "From theory to practice.",
+                     "description":  "Hands-on experience in cyber security, networking and software development.",
+                     "security":  "Cyber Security",
+                     "development":  "Software Development",
+                     "details":  "Project Details",
+                     "wazuh":  {
+                                   "description":  "Development of custom detection rules and automated event correlation for a Wazuh SIEM environment.",
+                                   "learned":  "Security event analysis, custom XML detection rules and automated security alert processing with Python."
+                               },
+                     "scanner":  {
+                                     "description":  "Multithreaded network scanner for detecting open TCP ports, featuring JSON reporting and automated tests.",
+                                     "learned":  "TCP/IP communication, socket programming, multithreading, error handling and automated unit testing with pytest."
+                                 },
+                     "homelab":  {
+                                     "description":  "Self-hosted Raspberry Pi infrastructure using Docker, DNS filtering and Cloudflare Tunnel.",
+                                     "learned":  "Linux administration, containerization, network configuration, DNS management and maintenance of self-hosted services."
+                                 },
+                     "owasp":  {
+                                   "description":  "Web application vulnerability analysis in a controlled OWASP Juice Shop security lab.",
+                                   "learned":  "Analysis of HTTP requests, authentication, JWT tokens, access controls and web application vulnerabilities using Burp Suite."
+                               }
+                 },
     "startsite": {
-           "subtitle": "Cyber Security Student",
-           "description": "Security Monitoring · Network Security · Software Development",
-           "specialization": "Linux · Python · SIEM · Networking"
-        }, 
-    "myWork": {
-        "myWork": "Projects",
-        "About": "About the project",
-        "text1-Project1": "Task manager inspired by the Kanban System. Create and Organize tasks using drag and drop functions, assign users and categories.",
-        "technologies": "Technologies I have used",
-        "learned": "What I have learned",
-        "text3-Project1": "I learned a variety of skills. My JavaScript knowledge was tested in combination with Firebase, which gave me a whole new understanding of how programming works. Additionally, I learned to organize myself within a team and take responsibility for deadlines.",
-        "ongoing": "Ongoing project",
-        "text4": "I am currently working on developing an online shop for pet foods. For me this is both exciting and challenging. In my work the key to success lies in good planning and execution.",
-        "letstalk": "Let`s Talk"
-    },
-    "myWork2": {
-        "About": "Über das Project",
-        "text1-Project1": "Mafia 5 is a Jump, Run and Shoot Game. Help Fernando find and eliminate the criminal San Davis.",
-        "technologies": "Technologies I have used",
-        "learned": "What I have learned",
-        "text3-Project1": "The focus in Mafia 5 is Object-oriented with class-based programming to develop a well-designed game with complex tasks such as collision detection."
-    },
-    "header": {
-    "contact": "Contact",
-    "mywork": "Projects",
-    "skills": "Skills",
-    "whyme": "About Me"
-    },
-    "whyme": {
-    "whyme": "About Me",
-    "label": "GET TO KNOW ME",
-    "headline": "Passionate about technology. Focused on security.",
-    "text1": "I am currently pursuing a B.Sc. in Cyber Security at IU International University. With a background in software development, I am expanding my knowledge in network security, Linux systems and security monitoring.",
-    "text2": "Through hands-on projects and my own homelab, I continuously develop my practical skills and deepen my understanding of cybersecurity.",
-    "education": "Education",
-    "educationText": "B.Sc. Cyber Security",
-    "security": "Security",
-    "securityText": "SIEM & Network Security",
-    "infrastructure": "Infrastructure",
-    "infrastructureText": "Linux & Homelab",
-    "development": "Development",
-    "developmentText": "Python & Angular",
-    "contactme": "Contact me"
-    },
-    "myskills": {
-    "whyme": "Technical Skills",
-    "label": "MY TECHNICAL TOOLKIT",
-    "headline": "Knowledge meets practice.",
-    "text1": "Technologies and tools I use in my studies, security labs and personal projects.",
-    "security": "Cyber Security",
-    "networking": "Networking",
-    "infrastructure": "Infrastructure",
-    "development": "Software Development",
-    "projects": "Explore my projects"
-    }    ,
-    "reference": {
-        "reference" : "Reference",
-        "text1": "Working with Eduard on our Kanban board project was truly enriching. His creative ideas took the project to a whole new level. You could see how curious he is and how much he enjoys developing himself.",
-        "text2": "Eduard is a reliable and motivated team player. He brings not only technical skills but also a positive attitude that enriches the entire team",
-        "text3": "Eduard is a friendly and helpful colleague who quickly familiarizes himself with new topics. His structured approach to tasks leads to excellent results.",
-        "headline" : "Need a teamplayer?",
-        "subline" : "Here what my colleagues said about me"
-    },
+                    "subtitle": "Cyber Security Student",
+                       "description": "Security Monitoring · Network Security · Software Development",
+                       "specialization": "Linux · Python · SIEM · Networking",
+                      "availability": "Open to opportunities",
+                      "greeting": "Hello, I'm",
+                      "projectsButton": "Explore my projects",
+                        "contactButton": "Contact me"
+                      },
+    "myWork":  {
+                   "myWork":  "Projects",
+                   "About":  "About the project",
+                   "text1-Project1":  "Task manager inspired by the Kanban System. Create and Organize tasks using drag and drop functions, assign users and categories.",
+                   "technologies":  "Technologies I have used",
+                   "learned":  "What I have learned",
+                   "text3-Project1":  "I learned a variety of skills. My JavaScript knowledge was tested in combination with Firebase, which gave me a whole new understanding of how programming works. Additionally, I learned to organize myself within a team and take responsibility for deadlines.",
+                   "ongoing":  "Ongoing project",
+                   "text4":  "I am currently working on developing an online shop for pet foods. For me this is both exciting and challenging. In my work the key to success lies in good planning and execution.",
+                   "letstalk":  "Let`s Talk"
+               },
+    "myWork2":  {
+                    "About":  "Über das Project",
+                    "text1-Project1":  "Mafia 5 is a Jump, Run and Shoot Game. Help Fernando find and eliminate the criminal San Davis.",
+                    "technologies":  "Technologies I have used",
+                    "learned":  "What I have learned",
+                    "text3-Project1":  "The focus in Mafia 5 is Object-oriented with class-based programming to develop a well-designed game with complex tasks such as collision detection."
+                },
+    "header":  {
+                       "home": "Home",
+                       "whyme": "About Me",
+                         "skills": "Skills",
+                         "mywork": "Projects",
+                          "education": "Education",
+                         "contact": "Contact"
+                },
+    "whyme":  {
+                  "whyme":  "About Me",
+                  "label":  "GET TO KNOW ME",
+                  "headline":  "Passionate about technology. Focused on security.",
+                  "text1":  "I am currently pursuing a B.Sc. in Cyber Security at IU International University. With a background in software development, I am expanding my knowledge in network security, Linux systems and security monitoring.",
+                  "text2":  "Through hands-on projects and my own homelab, I continuously develop my practical skills and deepen my understanding of cybersecurity.",
+                  "education":  "Education",
+                  "educationText":  "B.Sc. Cyber Security",
+                  "security":  "Security",
+                  "securityText":  "SIEM \u0026 Network Security",
+                  "infrastructure":  "Infrastructure",
+                  "infrastructureText":  "Linux \u0026 Homelab",
+                  "development":  "Development",
+                  "developmentText":  "Python \u0026 Angular",
+                  "contactme":  "Contact me"
+              },
+    "myskills":  {
+                     "whyme":  "Technical Skills",
+                     "label":  "MY TECHNICAL TOOLKIT",
+                     "headline":  "Knowledge meets practice.",
+                     "text1":  "Technologies and tools I use in my studies, security labs and personal projects.",
+                     "security":  "Cyber Security",
+                     "networking":  "Networking",
+                     "infrastructure":  "Infrastructure",
+                     "development":  "Software Development",
+                     "projects":  "Explore my projects"
+                 },
+    "reference":  {
+                      "reference":  "Reference",
+                      "text1":  "Working with Eduard on our Kanban board project was truly enriching. His creative ideas took the project to a whole new level. You could see how curious he is and how much he enjoys developing himself.",
+                      "text2":  "Eduard is a reliable and motivated team player. He brings not only technical skills but also a positive attitude that enriches the entire team",
+                      "text3":  "Eduard is a friendly and helpful colleague who quickly familiarizes himself with new topics. His structured approach to tasks leads to excellent results.",
+                      "headline":  "Need a teamplayer?",
+                      "subline":  "Here what my colleagues said about me"
+                  },
     "contactme":  {
-        "contactme": "Contact me",
-        "input1": "Your name",
-        "input2": "Your email",
-        "input3": "Your message"
-    },
+                      "contactme":  "Contact me",
+                      "input1":  "Your name",
+                      "input2":  "Your email",
+                      "input3":  "Your message"
+                  },
     "letuswork":  {
-        "text1": "Let us work together",
-        "text2": "If you're looking for someone for your next project—whether it's a business app or something else—and you value clean code and a dedicated developer who is eager to grow and learn new things, then I'm the right fit for you.",
-        "legalnotice": "Legal notice",
-        "privaci": "Privacy policy"
-    },
+                      "text1":  "Let us work together",
+                      "text2":  "If you\u0027re looking for someone for your next project—whether it\u0027s a business app or something else—and you value clean code and a dedicated developer who is eager to grow and learn new things, then I\u0027m the right fit for you.",
+                      "legalnotice":  "Legal notice",
+                      "privaci":  "Privacy policy"
+                  },
     "imprint":  {
-        "text1": "Imprint",
-        "text2": "Contact"
-    },
-        "privacy_policy": {
-          "title": "Privacy Policy",
-          "overview": {
-            "title": "1. Privacy at a Glance",
-            "general": {
-              "title": "General Information",
-              "content": "The following information provides a simple overview of what happens to your personal data when you visit this website. Personal data is any data by which you can be personally identified. Detailed information on data protection can be found in our Privacy Policy below."
-            },
-            "data_collection": {
-              "title": "Data Collection on this Website",
-              "responsible": {
-                "title": "Who is responsible for data collection on this website?",
-                "content": "The data processing on this website is carried out by the website operator. You can find their contact details in the section 'Notice concerning the responsible party' in this Privacy Policy."
-              },
-              "how": {
-                "title": "How do we collect your data?",
-                "content": "Your data is collected, firstly, when you provide it to us. This may be data that you enter into a contact form, for example. Other data is collected automatically or with your consent when you visit the website by our IT systems. This mainly includes technical data (e.g., internet browser, operating system, or time of the page visit). This data is collected automatically as soon as you enter this website."
-              },
-              "usage": {
-                "title": "What do we use your data for?",
-                "content": "Part of the data is collected to ensure the website is provided without errors. Other data may be used to analyze your user behavior."
-              },
-              "rights": {
-                "title": "What rights do you have regarding your data?",
-                "content": "You have the right at any time to obtain information free of charge about the origin, recipient, and purpose of your stored personal data. You also have the right to request correction or deletion of this data. If you have given your consent to data processing, you can revoke this consent at any time for the future. Additionally, you have the right to request the restriction of the processing of your personal data under certain circumstances. Furthermore, you have the right to lodge a complaint with the relevant supervisory authority. For further questions regarding data protection, you can contact us at any time."
-              },
-              "tools": {
-                "title": "Analysis Tools and Third-Party Tools",
-                "content": "When you visit this website, your browsing behavior may be statistically evaluated. This is mainly done with so-called analytics programs. Detailed information on these analytics programs can be found in the following Privacy Policy."
-              }
-            }
-          },
-          "hosting": {
-            "title": "2. Hosting",
-            "provider": {
-              "title": "We host our website content with the following provider:",
-              "details": "Provider is ALL-INKL.COM - Neue Medien Münnich, owned by René Münnich, Hauptstraße 68, 02742 Friedersdorf (hereinafter All-Inkl). You can find more details in All-Inkl's Privacy Policy: https://all-inkl.com/datenschutzinformationen/."
-            },
-            "legal_basis": {
-              "title": "The use of All-Inkl is based on Article 6(1)(f) GDPR.",
-              "content": "We have a legitimate interest in ensuring the most reliable presentation of our website. If appropriate consent has been requested, processing takes place exclusively on the basis of Article 6(1)(a) GDPR and § 25(1) TDDDG, insofar as the consent includes the storage of cookies or access to information in the user’s end device (e.g., device fingerprinting) within the meaning of the TDDDG. Consent can be revoked at any time."
-            }
-          },
-          "general_info": {
-            "title": "3. General Information and Mandatory Information",
-            "data_protection": {
-              "title": "Data Protection",
-              "content": "The operators of these pages take the protection of your personal data very seriously. We treat your personal data confidentially and in accordance with statutory data protection regulations and this Privacy Policy. When you use this website, various personal data are collected. Personal data is any data by which you can be personally identified. This Privacy Policy explains what data we collect and what we use it for. It also explains how and for what purpose this occurs. We point out that data transmission on the internet (e.g., communication by email) can have security gaps. Complete protection of data from access by third parties is not possible."
-            },
-            "responsible": {
-              "title": "Notice Concerning the Responsible Party",
-              "content": "The responsible party for data processing on this website is: Eduard Kammerzel, 55239 Gau-Odernheim Im Angel 13, Phone: +49 176 30666782, Email: likeaedu@gmail.com."
-            }
-          }
-        }
-      
-
+                    "text1":  "Imprint",
+                    "text2":  "Contact"
+                },
+    "privacy_policy":  {
+                           "title":  "Privacy Policy",
+                           "overview":  {
+                                            "title":  "1. Privacy at a Glance",
+                                            "general":  {
+                                                            "title":  "General Information",
+                                                            "content":  "The following information provides a simple overview of what happens to your personal data when you visit this website. Personal data is any data by which you can be personally identified. Detailed information on data protection can be found in our Privacy Policy below."
+                                                        },
+                                            "data_collection":  {
+                                                                    "title":  "Data Collection on this Website",
+                                                                    "responsible":  {
+                                                                                        "title":  "Who is responsible for data collection on this website?",
+                                                                                        "content":  "The data processing on this website is carried out by the website operator. You can find their contact details in the section \u0027Notice concerning the responsible party\u0027 in this Privacy Policy."
+                                                                                    },
+                                                                    "how":  {
+                                                                                "title":  "How do we collect your data?",
+                                                                                "content":  "Your data is collected, firstly, when you provide it to us. This may be data that you enter into a contact form, for example. Other data is collected automatically or with your consent when you visit the website by our IT systems. This mainly includes technical data (e.g., internet browser, operating system, or time of the page visit). This data is collected automatically as soon as you enter this website."
+                                                                            },
+                                                                    "usage":  {
+                                                                                  "title":  "What do we use your data for?",
+                                                                                  "content":  "Part of the data is collected to ensure the website is provided without errors. Other data may be used to analyze your user behavior."
+                                                                              },
+                                                                    "rights":  {
+                                                                                   "title":  "What rights do you have regarding your data?",
+                                                                                   "content":  "You have the right at any time to obtain information free of charge about the origin, recipient, and purpose of your stored personal data. You also have the right to request correction or deletion of this data. If you have given your consent to data processing, you can revoke this consent at any time for the future. Additionally, you have the right to request the restriction of the processing of your personal data under certain circumstances. Furthermore, you have the right to lodge a complaint with the relevant supervisory authority. For further questions regarding data protection, you can contact us at any time."
+                                                                               },
+                                                                    "tools":  {
+                                                                                  "title":  "Analysis Tools and Third-Party Tools",
+                                                                                  "content":  "When you visit this website, your browsing behavior may be statistically evaluated. This is mainly done with so-called analytics programs. Detailed information on these analytics programs can be found in the following Privacy Policy."
+                                                                              }
+                                                                }
+                                        },
+                           "hosting":  {
+                                           "title":  "2. Hosting",
+                                           "provider":  {
+                                                            "title":  "We host our website content with the following provider:",
+                                                            "details":  "Provider is ALL-INKL.COM - Neue Medien Münnich, owned by René Münnich, Hauptstraße 68, 02742 Friedersdorf (hereinafter All-Inkl). You can find more details in All-Inkl\u0027s Privacy Policy: https://all-inkl.com/datenschutzinformationen/."
+                                                        },
+                                           "legal_basis":  {
+                                                               "title":  "The use of All-Inkl is based on Article 6(1)(f) GDPR.",
+                                                               "content":  "We have a legitimate interest in ensuring the most reliable presentation of our website. If appropriate consent has been requested, processing takes place exclusively on the basis of Article 6(1)(a) GDPR and § 25(1) TDDDG, insofar as the consent includes the storage of cookies or access to information in the user’s end device (e.g., device fingerprinting) within the meaning of the TDDDG. Consent can be revoked at any time."
+                                                           }
+                                       },
+                           "general_info":  {
+                                                "title":  "3. General Information and Mandatory Information",
+                                                "data_protection":  {
+                                                                        "title":  "Data Protection",
+                                                                        "content":  "The operators of these pages take the protection of your personal data very seriously. We treat your personal data confidentially and in accordance with statutory data protection regulations and this Privacy Policy. When you use this website, various personal data are collected. Personal data is any data by which you can be personally identified. This Privacy Policy explains what data we collect and what we use it for. It also explains how and for what purpose this occurs. We point out that data transmission on the internet (e.g., communication by email) can have security gaps. Complete protection of data from access by third parties is not possible."
+                                                                    },
+                                                "responsible":  {
+                                                                    "title":  "Notice Concerning the Responsible Party",
+                                                                    "content":  "The responsible party for data processing on this website is: Eduard Kammerzel, 55239 Gau-Odernheim Im Angel 13, Phone: +49 176 30666782, Email: likeaedu@gmail.com."
+                                                                }
+                                            }
+                       },
+    "learning":  {
+                     "title":  "Education",
+                     "label":  "Education \u0026 Continuous Learning",
+                     "headline":  "Always learning. Always improving.",
+                     "description":  "Combining academic knowledge with practical experience in cyber security.",
+                     "nextSection":  "Go to contact section",
+                     "university":  {
+                                        "category":  "Academic Education",
+                                        "description":  "Bachelor\u0027s degree studies focusing on IT security, networking, cryptography and operating systems."
+                                    },
+                     "tryhackme":  {
+                                       "category":  "Practical Training",
+                                       "institution":  "Hands-on Security Labs",
+                                       "description":  "Practical CTF challenges, network analysis, Linux, enumeration and penetration testing fundamentals."
+                                   },
+                     "development":  {
+                                         "category":  "Software Development",
+                                         "description":  "Hands-on training in modern web development, programming and the implementation of software projects."
+                                     },
+                     "independent":  {
+                                         "category":  "Self-directed Learning",
+                                         "title":  "Independent Learning",
+                                         "description":  "Continuously expanding my knowledge of security monitoring, vulnerability analysis and self-hosted IT infrastructure."
+                                     },
+                     "tags":  {
+                                  "degree":  "Bachelor of Science",
+                                  "inProgress":  "In Progress"
+                              }
+                 },
+    "contact":  {
+                    "title":  "Contact",
+                    "label":  "Get in touch",
+                    "formTitle":  "Send me a message.",
+                    "formDescription":  "Have a question or a career opportunity? I would love to hear from you.",
+                    "name":  "Your name",
+                    "namePlaceholder":  "John Doe",
+                    "email":  "Your email address",
+                    "emailPlaceholder":  "john@example.com",
+                    "message":  "Your message",
+                    "messagePlaceholder":  "How can I help you?",
+                    "privacyText":  "I have read the following:",
+                    "privacyLink":  "Privacy Policy",
+                    "send":  "Send Message",
+                    "sending":  "Sending message...",
+                    "success":  "Your message has been successfully submitted.",
+                    "connectLabel":  "Let\u0027s connect",
+                    "connectTitle":  "Let\u0027s build something secure.",
+                    "connectDescription":  "I\u0027m interested in career opportunities in cyber security, IT infrastructure and software development.",
+                    "availability":  "Open to opportunities",
+                    "workingStudent":  "Working Student",
+                    "location":  "Location",
+                    "country":  "Germany",
+                    "backToTop":  "Back to homepage",
+                    "links":  {
+                                  "email":  "Contact me directly",
+                                  "linkedin":  "My professional network",
+                                  "github":  "Explore my projects"
+                              },
+                    "errors":  {
+                                   "name":  "Please enter a valid name (2–100 characters).",
+                                   "email":  "Please enter a valid email address.",
+                                   "message":  "Your message must contain between 10 and 2000 characters.",
+                                   "submit":  "Your message could not be submitted. Please check your input or try again later."
+                               }
+                }
 }

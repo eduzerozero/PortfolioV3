@@ -1,111 +1,179 @@
-<div class="container fontQuantico scroll_smooth target4">
-  <div class="contant">
-    <span class="contactme target4">{{
-      "contactme.contactme" | translate
-    }}</span>
-    <div class="fomular">
-      <div id="feedback" class="feedback d-none">
-        <div class="wrapper">
-          <svg
-            class="checkmark"
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 52 52"
-          >
-            <circle
-              class="checkmark__circle"
-              cx="26"
-              cy="26"
-              r="25"
-              fill="none"
-            />
-            <path
-              class="checkmark__check"
-              fill="none"
-              d="M14.1 27.2l7.1 7.2 16.7-16.8"
-            />
-          </svg>
-        </div>
+<section class="content fontQuantico scroll_smooth target4">
+  <div class="container">
+    <h2 class="section-title">
+      {{ "contact.title" | translate }}
+    </h2>
+
+    <div class="form-wrapper">
+      <div class="form-intro">
+        <span class="eyebrow">
+          {{ "contact.label" | translate }}
+        </span>
+
+        <h2>{{ "contact.formTitle" | translate }}</h2>
+
+        <p>{{ "contact.formDescription" | translate }}</p>
       </div>
+
       <form
-        (ngSubmit)="onSubmit(contactForm)"
         #contactForm="ngForm"
-        class="form"
+        (ngSubmit)="onSubmit(contactForm)"
+        class="contact-form"
       >
-        <input
-          #name="ngModel"
-          [(ngModel)]="contactData.name"
-          minlength="4"
-          name="name"
-          type="text"
-          id="name"
-          placeholder="Your name"
-          required
-        />
-        @if (!name.valid && name.touched && !name.disabled) {
-          <span class="warn_text">Please enter a name</span>
-        }
+        <!-- Name -->
 
-        <input
-          #email="ngModel"
-          [(ngModel)]="contactData.email"
-          name="email"
-          type="email"
-          id="email"
-          placeholder="Your e-mail"
-          required
-          pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}"
-        />
+        <div class="form-group">
+          <label for="name">
+            {{ "contact.name" | translate }}
+          </label>
 
-        @if (!email.valid && email.touched && !email.disabled) {
-          <span class="warn_text">Please enter a email</span>
-        }
+          <input
+            id="name"
+            name="name"
+            type="text"
+            #name="ngModel"
+            [(ngModel)]="contactData.name"
+            [placeholder]="'contact.namePlaceholder' | translate"
+            autocomplete="name"
+            minlength="2"
+            maxlength="100"
+            required
+          />
 
-        <textarea
-          #message="ngModel"
-          [(ngModel)]="contactData.message"
-          name="text"
-          minlength="4"
-          type="message"
-          id="message"
-          placeholder="Youre message"
-          required
-        ></textarea>
-
-        @if (!message.valid && message.touched && !message.disabled) {
-          <span class="warn_text">Please enter a message</span>
-        }
-
-        <div class="privacy_policy">
-          <div class="checkbox-wrapper-40">
-            <input id="check" type="checkbox" />
-            <span class="checkbox"></span>
-          </div>
-          <span class="policy_text" aria-labelledby="check" aria-required="true"
-            >I've raed the <a href="policy">privacy policy </a>and agree to the
-            processing of my data as outlined.</span
-          >
+          @if (name.invalid && name.touched) {
+            <span class="error-message">
+              {{ "contact.errors.name" | translate }}
+            </span>
+          }
         </div>
-        <input id="submit" class="submit" type="submit" value="Send" disabled />
+
+        <!-- Email -->
+
+        <div class="form-group">
+          <label for="email">
+            {{ "contact.email" | translate }}
+          </label>
+
+          <input
+            id="email"
+            name="email"
+            type="email"
+            #email="ngModel"
+            [(ngModel)]="contactData.email"
+            [placeholder]="'contact.emailPlaceholder' | translate"
+            autocomplete="email"
+            maxlength="254"
+            email
+            required
+          />
+
+          @if (email.invalid && email.touched) {
+            <span class="error-message">
+              {{ "contact.errors.email" | translate }}
+            </span>
+          }
+        </div>
+
+        <!-- Message -->
+
+        <div class="form-group">
+          <label for="message">
+            {{ "contact.message" | translate }}
+          </label>
+
+          <textarea
+            id="message"
+            name="message"
+            #message="ngModel"
+            [(ngModel)]="contactData.message"
+            [placeholder]="'contact.messagePlaceholder' | translate"
+            minlength="10"
+            maxlength="2000"
+            rows="5"
+            required
+          >
+          </textarea>
+
+          <span class="character-counter">
+            {{ contactData.message?.length || 0 }} / 2000
+          </span>
+
+          @if (message.invalid && message.touched) {
+            <span class="error-message">
+              {{ "contact.errors.message" | translate }}
+            </span>
+          }
+        </div>
+
+        <!-- Honeypot spam protection -->
+
+        <div class="contact-website" aria-hidden="true">
+          <label for="contact-website">Website</label>
+
+          <input
+            id="contact-website"
+            name="website"
+            type="text"
+            [(ngModel)]="contactData.website"
+            autocomplete="off"
+            tabindex="-1"
+          />
+        </div>
+
+        <!-- Privacy policy -->
+
+        <div class="privacy-policy">
+          <input
+            id="privacy"
+            name="privacy"
+            type="checkbox"
+            [(ngModel)]="privacyAccepted"
+            required
+          />
+
+          <div class="privacy-text">
+            <label for="privacy">
+              {{ "contact.privacyText" | translate }}
+            </label>
+
+            <a href="policy">
+              {{ "contact.privacyLink" | translate }}
+            </a>
+          </div>
+        </div>
+
+        <!-- Submit button -->
+
+        <button
+          class="submit-button"
+          type="submit"
+          [disabled]="contactForm.invalid || !privacyAccepted || isSubmitting"
+        >
+          @if (isSubmitting) {
+            <span class="spinner"></span>
+            {{ "contact.sending" | translate }}
+          } @else {
+            {{ "contact.send" | translate }}
+            <span aria-hidden="true">↗</span>
+          }
+        </button>
+
+        <!-- Feedback -->
+
+        <div class="feedback" aria-live="polite">
+          @if (submitSuccess) {
+            <div class="success-message">
+              {{ "contact.success" | translate }}
+            </div>
+          }
+
+          @if (submitError) {
+            <div class="error-message">
+              {{ "contact.errors.submit" | translate }}
+            </div>
+          }
+        </div>
       </form>
     </div>
-    <a href="#start"
-      ><img
-        class="arrow"
-        src="assets/img/Arrow to switch the sections.png"
-        alt=""
-    /></a>
-    <div class="social-medias">
-      <a href="mailto:likeaedu@mail.com"
-        ><img src="assets/img/Vector.png" alt=""
-      /></a>
-      <a
-        href="https://www.linkedin.com/in/eduard-kammerzel-877b77206/"
-        target="_blank"
-        ><img src="assets/img/Vector2.png" alt=""
-      /></a>
-      <a href="https://github.com/eduzerozero" target="_blank"
-        ><img src="assets/img/Vector3.png" alt=""
-      /></a>
-    </div>
   </div>
-</div>
+</section>

@@ -1,7 +1,43 @@
+:host {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    background-color: #111111;
+}
+
+// Legal pages
+
+:host:has(app-policy),
+:host:has(app-imprint) {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    height: auto;
+    min-height: 100dvh;
+
+    overflow: visible;
+
+    >app-policy,
+    >app-imprint {
+        display: block;
+        flex: 1 0 auto;
+        width: 100%;
+        min-width: 0;
+    }
+
+    >app-footer {
+        display: block;
+        flex-shrink: 0;
+        width: 100%;
+    }
+}
+
+// Mobile layout
+
 @media (max-width: 900px) {
     :host {
         display: flex;
         flex-direction: column;
     }
-
 }
