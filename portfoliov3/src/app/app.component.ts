@@ -32,6 +32,11 @@ export class AppComponent implements AfterViewInit, OnDestroy {
       return;
     }
 
+    // Enable horizontal scrolling only on the portfolio page.
+    if (!this.scrollContainer.querySelector('app-maincontent')) {
+      return;
+    }
+
     const target = event.target;
 
     if (

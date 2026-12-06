@@ -27,10 +27,10 @@
         flex-direction: column;
 
         width: 100%;
-        height: 100%;
+        height: auto;
+        min-height: 0;
 
-        overflow-y: hidden;
-        overflow-x: hidden;
+        overflow: visible;
 
         background: linear-gradient(to bottom,
                 rgb(22, 22, 22),
@@ -38,7 +38,7 @@
     }
 
     .switch-component {
-        flex-direction: column-reverse;
+        flex-direction: column;
         width: 100%;
     }
 }

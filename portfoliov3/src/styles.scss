@@ -249,15 +249,45 @@ section:has(> .section-next) {
 
 // Vertical scrolling for legal pages
 
+
+// Vertical scrolling for legal pages
+
+html:has(app-policy),
+html:has(app-imprint) {
+  height: auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scroll-behavior: auto;
+}
+
 body:has(app-policy),
 body:has(app-imprint) {
   display: block;
+
   width: 100%;
   height: auto;
   min-height: 100dvh;
 
   overflow-x: hidden;
-  overflow-y: auto;
+  overflow-y: visible;
 
   background-color: #111111;
+}
+
+#scroll:has(app-policy),
+#scroll:has(app-imprint) {
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+  height: auto;
+  min-height: 100dvh;
+  max-height: none;
+
+  overflow: visible;
+
+  scroll-snap-type: none;
+  scroll-padding: 0;
+
+  touch-action: pan-y;
 }

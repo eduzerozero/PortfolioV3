@@ -269,20 +269,77 @@
     }
 }
 
-@media (max-width: 600px) {
 
-    .learning-grid {
-        grid-template-columns: 1fr;
-    }
+@media (max-width: 600px) {
 
     .container {
         padding: 45px 16px;
+        gap: 24px;
     }
 
     .section-title {
         font-size: 32px;
     }
+
+    .section-intro {
+        gap: 8px;
+
+        h2 {
+            font-size: 26px;
+            line-height: 1.3;
+        }
+
+        p {
+            font-size: 15px;
+            line-height: 1.6;
+        }
+    }
+
+    .learning-content {
+        gap: 20px;
+    }
+
+    .learning-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+    }
+
+    .learning-card {
+        padding: 16px;
+        gap: 12px;
+
+        h3 {
+            font-size: 22px;
+        }
+    }
+
+    .category {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .number {
+        flex-shrink: 0;
+    }
+
+    .institution {
+        font-size: 14px;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+    }
+
+    .description {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .technology-tag {
+        max-width: 100%;
+        box-sizing: border-box;
+        overflow-wrap: anywhere;
+    }
 }
+
 
 @media (prefers-reduced-motion: reduce) {
 
