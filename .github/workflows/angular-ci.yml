@@ -47,7 +47,7 @@ jobs:
         run: npx tsc --noEmit -p tsconfig.spec.json
 
       - name: Run unit tests
-        run: npx ng test --watch=false --browsers=ChromeHeadless
+        run: npx ng test --watch=false
 
       - name: Security audit
         run: npm audit --audit-level=moderate

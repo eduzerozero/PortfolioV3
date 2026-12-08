@@ -1,79 +1,53 @@
-import {
-  AfterViewInit,
-  OnDestroy,
-  Component,
-  ChangeDetectionStrategy,
-} from '@angular/core';
-
+import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { TranslateModule } from '@ngx-translate/core';
 
-@Component({
-  selector: 'app-myskills',
-  imports: [TranslateModule],
-  templateUrl: './myskills.component.html',
-  changeDetection: ChangeDetectionStrategy.Eager,
-  styleUrl: './myskills.component.scss',
-})
-export class MyskillsComponent implements AfterViewInit, OnDestroy {
-  private observer?: IntersectionObserver;
+import { MyskillsComponent } from './myskills.component';
 
-  readonly skillCategories = [
-    {
-      number: '01',
-      title: 'myskills.security',
-      skills: ['Wazuh SIEM', 'Burp Suite', 'Nmap', 'Kali Linux', 'OWASP'],
-    },
-    {
-      number: '02',
-      title: 'myskills.networking',
-      skills: ['TCP/IP', 'DNS', 'DHCP', 'Port Scanning', 'IPv4 / IPv6'],
-    },
-    {
-      number: '03',
-      title: 'myskills.infrastructure',
-      skills: [
-        'Linux',
-        'Docker',
-        'Portainer',
-        'Raspberry Pi',
-        'Cloudflare',
-        'Pi-hole',
-      ],
-    },
-    {
-      number: '04',
-      title: 'myskills.development',
-      skills: [
-        'Python',
-        'Angular',
-        'TypeScript',
-        'JavaScript',
-        'Git / GitHub',
-        'pytest',
-      ],
-    },
-  ];
+describe('MyskillsComponent', () => {
+  let component: MyskillsComponent;
+  let fixture: ComponentFixture<MyskillsComponent>;
 
-  ngAfterViewInit(): void {
-    this.changeColor();
-  }
+  beforeEach(async () => {
+    await TestBed.configureTestingModule({
+      imports: [MyskillsComponent, TranslateModule.forRoot()],
+    }).compileComponents();
 
-  private changeColor(): void {
-    const navItem = document.getElementById('myskills');
-    const target = document.querySelector('.target2');
+    fixture = TestBed.createComponent(MyskillsComponent);
+    component = fixture.componentInstance;
+    fixture.detectChanges();
+  });
 
-    if (!navItem || !target) return;
+  it('should create', () => {
+    expect(component).toBeTruthy();
+  });
 
-    this.observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        navItem.classList.toggle('white', entry.isIntersecting);
-      });
-    });
+  it('should contain four skill categories', () => {
+    expect(component.skillCategories).toHaveLength(4);
+  });
 
-    this.observer.observe(target);
-  }
+  it('should contain cyber security skills', () => {
+    const category = component.skillCategories.find(
+      (item) => item.title === 'myskills.security',
+    );
 
-  ngOnDestroy(): void {
-    this.observer?.disconnect();
-  }
-}
+    expect(category?.skills).toContain('Wazuh SIEM');
+    expect(category?.skills).toContain('Nmap');
+    expect(category?.skills).toContain('Burp Suite');
+  });
+
+  it('should contain infrastructure skills', () => {
+    const category = component.skillCategories.find(
+      (item) => item.title === 'myskills.infrastructure',
+    );
+
+    expect(category?.skills).toContain('Linux');
+    expect(category?.skills).toContain('Docker');
+    expect(category?.skills).toContain('Cloudflare');
+  });
+
+  it('should not contain empty skill categories', () => {
+    for (const category of component.skillCategories) {
+      expect(category.skills.length).toBeGreaterThan(0);
+    }
+  });
+});

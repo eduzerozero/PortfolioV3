@@ -80,27 +80,10 @@
           }
         },
         "test": {
-          "builder": "@angular/build:karma",
-          "options": {
-            "polyfills": [
-              "zone.js",
-              "zone.js/testing"
-            ],
-            "tsConfig": "tsconfig.spec.json",
-            "inlineStyleLanguage": "scss",
-            "assets": [
-                "src/favicon.ico",
-                {
-                   "glob": "**/*",
-                   "input": "src/assets",
-                   "output": "/assets/"
-               }
-             ],
-            "styles": [
-              "src/styles.scss"
-            ],
-            "scripts": []
-          }
+              "builder": "@angular/build:unit-test",
+              "options": {
+              "tsConfig": "tsconfig.spec.json"
+            }
         }
       }
     }
