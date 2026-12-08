@@ -1,87 +1,82 @@
 @use '../../../styles/index' as *;
 
 .container_footer {
-  background-color: $prime;
-  width: 100px;
-  height: 100%;
+  display: none;
 }
 
-.imprint-footer {
-  left: 0px;
-  height: 150px;
+.container_footer.imprint-footer {
+  display: block;
+
+  position: relative;
   width: 100%;
-  bottom: 0px;
-  position: absolute;
-  background-color: $prime;
+  height: auto;
+  box-sizing: border-box;
+
+  padding-left: 172px;
+
+  background: #141613;
+  border-top: 1px solid rgba(181, 233, 59, 0.15);
   color: white;
 }
 
 .footer_imprint {
-  height: 100%;
-  gap: 15px;
-  margin-left: 172px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 28px 40px;
+
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
-  flex-direction: column;
-  color: #4A4A4A;
+  flex-wrap: wrap;
+  gap: 20px;
 
   >img {
-    height: 50px;
+    height: 44px;
+    width: auto;
+    filter: brightness(0) saturate(100%) invert(83%) sepia(88%) saturate(574%) hue-rotate(27deg);
   }
 
   >.text {
-    font-size: 20px;
+    font-size: 14px;
+    color: #a6a6a6;
   }
 }
 
-.Legal_notice {
-  display: none;
+.footer-extra {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
 }
 
+.Legal_notice,
 .privacy_policy {
-  display: none;
+  color: #bdbdbd;
+  font-size: 14px;
+  text-decoration: none;
+
+  &:hover {
+    color: $prime;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $prime;
+    outline-offset: 4px;
+  }
 }
 
 @media (max-width: 900px) {
-  .container_footer {
-    width: 100%;
-    height: 153px;
-    bottom: 0;
-    left: 0;
-    position: relative;
+  .container_footer.imprint-footer {
+    padding-left: 0;
   }
 
   .footer_imprint {
-    margin-left: 0px;
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
   }
 
   .footer-extra {
-    display: flex;
-    gap: 20px;
-  }
-
-  .Legal_notice {
-    display: flex;
-    text-decoration: none;
-    color: #4A4A4A;
-    ;
-
-    &:hover {
-      cursor: pointer;
-      color: #D3ED97;
-    }
-  }
-
-  .privacy_policy {
-    display: flex;
-    text-decoration: none;
-    color: #4A4A4A;
-    ;
-
-    &:hover {
-      cursor: pointer;
-      color: #D3ED97;
-    }
+    justify-content: center;
   }
 }

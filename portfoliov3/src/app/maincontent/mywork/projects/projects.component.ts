@@ -87,6 +87,7 @@ export class ProjectsComponent {
       technologies: ['JavaScript', 'HTML', 'CSS', 'Firebase', 'Git'],
       image: 'assets/img/Property 1=Jon Hover.png',
       github: 'https://github.com/Sanorea/Join',
+      liveTest: 'https://join.eduard-kammerzel.com/',
     },
     {
       id: 'mafia-5',
@@ -99,6 +100,7 @@ export class ProjectsComponent {
       technologies: ['JavaScript', 'HTML', 'CSS'],
       image: 'assets/img/mafia.png',
       github: 'https://github.com/xSportlich/Gangster-Game',
+      liveTest: 'https://gangster-game.eduard-kammerzel.com/',
     },
   ];
 

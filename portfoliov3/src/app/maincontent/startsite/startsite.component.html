@@ -1,39 +1,62 @@
-<div class="content fontQuantico">
+<section class="content fontQuantico">
   <div class="top">
     <div class="top_bar">
       <div class="social-medias">
-        <a href="mailto:likeaedu@mail.com"
-          ><img src="assets/img/Vector.png" alt=""
-        /></a>
+        <a href="mailto:likeaedu@mail.com" aria-label="Email">
+          <img src="assets/img/Vector.png" alt="" />
+        </a>
+
         <a
           href="https://www.linkedin.com/in/eduard-kammerzel-877b77206/"
           target="_blank"
-          ><img src="assets/img/Vector2.png" alt=""
-        /></a>
-        <a href="https://github.com/eduzerozero" target="_blank"
-          ><img src="assets/img/Vector3.png" alt=""
-        /></a>
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+        >
+          <img src="assets/img/Vector2.png" alt="" />
+        </a>
+
+        <a
+          href="https://github.com/eduzerozero"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+        >
+          <img src="assets/img/Vector3.png" alt="" />
+        </a>
       </div>
+
       <div class="langueges">
-        <a id="german" (click)="switchLanguegs('de')">DE</a>
+        <button id="german" (click)="switchLanguegs('de')">DE</button>
+
         <div class="space-content"></div>
-        <a id="english" class="point" (click)="switchLanguegs('en')">EN</a>
+
+        <button id="english" class="point" (click)="switchLanguegs('en')">
+          EN
+        </button>
       </div>
     </div>
   </div>
+
   <div class="mid">
     <div class="title">
-      <div class="alzey">Alzey</div>
+      <div class="availability">
+        <span class="status-dot"></span>
+        {{ "startsite.availability" | translate }}
+      </div>
 
-      <div class="name">Eduard Kammerzel</div>
+      <div class="intro">
+        {{ "startsite.greeting" | translate }}
+      </div>
 
-      <div class="subtitle">
+      <h1 class="name">Eduard Kammerzel.</h1>
+
+      <h2 class="subtitle">
         {{ "startsite.subtitle" | translate }}
-      </div>
+      </h2>
 
-      <div class="description">
+      <p class="description">
         {{ "startsite.description" | translate }}
-      </div>
+      </p>
 
       <div class="specialization">
         <span>Linux</span>
@@ -42,10 +65,49 @@
         <span>Networking</span>
         <span>Docker</span>
       </div>
+
+      <div class="hero-actions">
+        <a href="#mywork" class="primary-button">
+          {{ "startsite.projectsButton" | translate }}
+          <span aria-hidden="true">↗</span>
+        </a>
+
+        <a href="#contact" class="secondary-button">
+          {{ "startsite.contactButton" | translate }}
+        </a>
+      </div>
+
+      <div class="location">
+        <span class="location-dot"></span>
+        Alzey, Germany
+      </div>
     </div>
-    <div><img class="me-img" src="assets/img/Udo1uGeg.png" alt="" /></div>
-    <a href="#whyme"
-      ><img src="assets/img/Arrow to switch the sections.png" alt=""
-    /></a>
+
+    <div class="portrait">
+      <div class="portrait-glow"></div>
+
+      <div class="portrait-frame"></div>
+
+      <img
+        class="me-img"
+        src="assets/img/Udo1uGeg.png"
+        alt="Eduard Kammerzel"
+        fetchpriority="high"
+      />
+    </div>
+
+    <a href="#whyme" class="section-next" aria-label="About me">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M4 12h16M13 5l7 7-7 7" />
+      </svg>
+    </a>
   </div>
-</div>
+</section>

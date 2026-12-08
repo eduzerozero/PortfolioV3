@@ -1,0 +1,16 @@
+{
+  "name": "portfolio/contact-backend",
+  "description": "Hardened PHP contact form backend",
+  "require": {
+    "php": "^8.3",
+    "ext-mbstring": "*",
+    "ext-openssl": "*",
+    "phpmailer/phpmailer": "^6.9"
+  },
+  "config": {
+    "platform": {
+      "php": "8.3.37"
+    },
+    "sort-packages": true
+  }
+}
