@@ -1,0 +1,31 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+secrets/
+**/secrets/
+smtp.env
+smtp.env.*
+!smtp.env.example
+
+# Certificates and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Backups and logs
+*.bak
+*.bak.*
+*.log
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Node.js
+node_modules/
+dist/
+.angular/
